@@ -21,23 +21,23 @@ The idea behind this product is to create a “barebones” budgeting app that c
 
 ### Description of intended features/backlog
 * Mobile development research
-Login
-Create database
-Organize database
-Easy to use User Interface
-Common default categories to budget in
-Add Customizations
-Ability to add, delete, and restructure categories
-Add income
-Set budget time period
-Allow for fingerprint authentication*
-Store individual expenses for each category
-Ability to compare spending over time per category.
-Add Graph per category
-Budgeted vs spending
-Lock total budget expenses, while adding flexibility between categories.
-Ability to Export a specific budget history in a .csv file.
-Rollover categories - allow excess spending to pull from it and unspent budget money is placed in this.
+* Login
+* Create database
+* Organize database
+* Easy to use User Interface
+* Common default categories to budget in
+* Add Customizations
+* Ability to add, delete, and restructure categories
+* Add income
+* Set budget time period
+* Allow for fingerprint authentication*
+* Store individual expenses for each category
+* Ability to compare spending over time per category.
+* Add Graph per category
+* Budgeted vs spending
+* Lock total budget expenses, while adding flexibility between categories.
+* Ability to Export a specific budget history in a .csv file.
+* Rollover categories - allow excess spending to pull from it and unspent budget money is placed in this.
 
 *Stretch Goals
 
