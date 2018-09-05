@@ -43,7 +43,9 @@ The idea behind this product is to create a “barebones” budgeting app that c
 
 ### Anticipated Platform/Tooling
 Android Studios
+
 Language: Java
+
 Possibly using Google to sign in.
 
 ### Ethical Considerations
