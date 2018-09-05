@@ -9,7 +9,7 @@
 
 ### Anticipation of Growth in Areas:
 
-**Andrew Olesak:**
+**Andrew Olesak:** Like the other members of our group, I don't have any experience in mobile app development other than just trying very simple applications in Android Studios.  While the back end is written in Java, incorporating in a user interface will be a little bit of a challenge. Also, I've mostly done solo programs up until this point, especially while using git.  I'll have to brush up on utilizing branches to help manage the project from a group perspective.
 
 **Daniel Gritters:** I have never created a mobile application before, so I have no experience with android studio. That will be my largest area of growth. The next largest will be working with a database through the app. I have experience with creating UIs; however, I wrote them in CM which will be different than how Java does their UIs. The majority of this project will end up being areas of growth for me, even in UIs which is where I have the most experience.
 
@@ -50,14 +50,10 @@ Possibly using Google to sign in.
 
 ### Ethical Considerations
 **1.3** Be honest and trustworthy.  
-**1.5** Honor intellectual property rights and give proper credit.  
 **2.1** Strive to achieve the highest quality in both the process and products of professional work.  
 **2.2** Maintain high standards of professional competence, conduct, and ethical practice.  
-**2.4** Accept and provide appropriate professional review.  
-**2.6** Accept only those responsibilities for which you are qualified, and honor those commitments.  
+**2.4** Accept and provide appropriate professional review.   
 **3.2** Manage personnel and resources to design and build systems that enhance the quality of working life.  
-**3.3** Establish appropriate rules for authorized uses of an organization's computing and communication resources and of the information they contain.  
+**3.4** Establish appropriate rules for authorized uses of an organization's computing and communication resources and of the information they contain.  
 **3.5** Articulate, apply, and support policies that protect the dignity of users and others affected by computing systems and related technologies.  
-**3.6** Create opportunities for members of the organization to learn, respect, and be accountable for the principles, limitations, and impacts of computer systems.  
-**4.1** Uphold, promote, and respect the principles of this code.  
-**4.2** Treat violations of this code as inconsistent with membership in the ACM.  
+**3.6** Create opportunities for members of the organization to learn, respect, and be accountable for the principles, limitations, and impacts of computer systems.
