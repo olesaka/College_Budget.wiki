@@ -13,7 +13,7 @@
 
 **Daniel Gritters:** I have never created a mobile application before, so I have no experience with android studio. That will be my largest area of growth. The next largest will be working with a database through the app. I have experience with creating UIs; however, I wrote them in CM which will be different than how Java does their UIs. The majority of this project will end up being areas of growth for me, even in UIs which is where I have the most experience.
 
-**Jacob Gonser:** I currently have no experience in mobile applications, either iOS or Android. I look forward to being able to dive into such a large and diverse field of software for the final challenge of my formal education. Additionally, my database experience is weaker than I’d like it to be, so this project will truly test my abilities in that regard as well. Overall, I’m excited to jump a project that pertains very little to what I already know, so I look forward to all the things I’ll learn during the semester.
+**Jacob Gonser:** I currently have no experience in mobile applications, either iOS or Android. I look forward to being able to dive into such a large and diverse field of software for the final challenge of my formal education. Additionally, my database experience is weaker than I’d like it to be, so this project will truly test my abilities in that regard as well. Overall, I’m excited to jump into a project that pertains very little to what I already know, so I look forward to all the things I’ll learn during the semester.
 
 
 ## Project Description
