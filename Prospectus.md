@@ -46,9 +46,9 @@ Android Studios
 Language: Java
 
 ### Ethical Considerations
-**1.3** Be honest and trustworthy.
-**1.5** Honor intellectual property rights and give proper credit.
-**2.1** Strive to achieve the highest quality in both the process and products of professional work.
+**1.3** Be honest and trustworthy.  
+**1.5** Honor intellectual property rights and give proper credit.  
+**2.1** Strive to achieve the highest quality in both the process and products of professional work.  
 **2.2** Maintain high standards of professional competence, conduct, and ethical practice.
 **2.4** Accept and provide appropriate professional review.
 **2.6** Accept only those responsibilities for which you are qualified, and honor those commitments.
