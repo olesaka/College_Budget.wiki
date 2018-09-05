@@ -4,4 +4,10 @@ Created github repository, shared links, and started my development journal and
 ### 8/31/18 (1 hours)
 Had team meeting to go over prospectus.
 
-# Total: 1.5 hours
+### 9/4/2018 (0.5 hours)
+Added to Prospectus
+
+### 9/5/2018 (0.5 hours)
+Added to Prospectus
+
+# Total: 2.5 hours
