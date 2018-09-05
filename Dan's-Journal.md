@@ -4,6 +4,10 @@ Welcome to the Dan's Journal!
 Started my development journal and linked my github.
 
 ### 8/31/18 (1 hours)
-Team Meeting to develop the Prospectus due on 9/4.
+Team Meeting to develop the Prospectus due on 9/5.
 
-# Total: 1.5 hours
+### 9/4/18 (1 hours)
+Worked on the Prospectus, adding my experience and areas of growth.
+
+
+# Total: 2.5 hours
