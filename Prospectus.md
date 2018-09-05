@@ -1,7 +1,7 @@
 # Team Description
 ### Summary of Technical Strengths
 
-**Andrew Olesak:**
+**Andrew Olesak:** My name is Andrew Olesak and I'm in my last semester of school at Grand Valley.  I'm currently continuing my internship at Macatawa Bank where I work in the .NET Framework.  That includes C#, Perl, and Visual Studio. Other languages I've used are C, C++, Java, Python, F#, and CSS, and JavaScript.  I also took the usability elective here at GV which helped me view software from the users perspective and how it should be incorporated into the software building process.  As a group member I feel that I have good leadership skills and show initiative to get the rest of the group going.  I like to be organized and am good at self learning new environments.
 
 **Daniel Gritters:**
 
