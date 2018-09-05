@@ -38,6 +38,7 @@ The idea behind this product is to create a “barebones” budgeting app that c
 * Lock total budget expenses, while adding flexibility between categories.
 * Ability to Export a specific budget history in a .csv file.
 * Rollover categories - allow excess spending to pull from it and unspent budget money is placed in this.
+* Link to certain bank API*
 
 *Stretch Goals
 
@@ -47,6 +48,8 @@ Android Studios
 Language: Java
 
 Possibly using Google to sign in.
+
+MySQL for the database.
 
 ### Ethical Considerations
 **1.3** Be honest and trustworthy.  
