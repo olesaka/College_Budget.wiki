@@ -3,7 +3,7 @@
 
 **Andrew Olesak:** My name is Andrew Olesak and I'm in my last semester of school at Grand Valley.  I'm currently continuing my internship at Macatawa Bank where I work in the .NET Framework.  That includes C#, Perl, and Visual Studio. Other languages I've used are C, C++, Java, Python, F#, and CSS, and JavaScript.  I also took the usability elective here at GV which helped me view software from the users perspective and how it should be incorporated into the software building process.  As a group member I feel that I have good leadership skills and show initiative to get the rest of the group going.  I like to be organized and am good at self learning new environments.
 
-**Daniel Gritters:**
+**Daniel Gritters:** I am Dan Gritters and am currently interning at Configura. At Configura, the majority of my tasks have been to create different user interfaces using their OO language, CM. As of recently, I was moved to a more technical branch of the company fixing bugs submitted by users and developers. I can learn languages quickly and can read other's code very well. Throughout my years at Grand Valley, I have picked up Java, C, C++, CSS, Python, with a little JavaScript and PHP. I have created a website that connected to a database, but am by no means an expert in either web development or databases. In groups, I enjoy to fill a supporting role, giving useful feedback and ideas. 
 
 **Jacob Gonser:** Jake is a Computer Science Major currently employed at applied Medical Device Institute where he works with software and hardware engineers to develop, test, and revise pre-market medical innovations. Jake is a strong team player, spending much of his time pair-programming and brain-storming feasibility of products. His background exists mostly in back-end and systems-level programming with a sprinkle of UI experience. He is familiar with the Java, C, C++, Python, and Rust programming languages. Jake is currently enrolled in GVSU’s Mobile App Development course, so he hopes to bring fresh experience to the table for this project.
 
@@ -11,7 +11,7 @@
 
 **Andrew Olesak:**
 
-**Daniel Gritters:**
+**Daniel Gritters:** I have never created a mobile application before, so I have no experience with android studio. That will be my largest area of growth. The next largest will be working with a database through the app. I have experience with creating UIs; however, I wrote them in CM which will be different than how Java does their UIs. The majority of this project will end up being areas of growth for me, even in UIs which is where I have the most experience.
 
 **Jacob Gonser:** I currently have no experience in mobile applications, either iOS or Android. I look forward to being able to dive into such a large and diverse field of software for the final challenge of my formal education. Additionally, my database experience is weaker than I’d like it to be, so this project will truly test my abilities in that regard as well. Overall, I’m excited to jump a project that pertains very little to what I already know, so I look forward to all the things I’ll learn during the semester.
 
