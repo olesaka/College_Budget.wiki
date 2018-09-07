@@ -9,5 +9,7 @@ Team Meeting to develop the Prospectus due on 9/5.
 ### 9/4/18 (1 hours)
 Worked on the Prospectus, adding my experience and areas of growth.
 
+### 9/4/18 (1.5 hours)
+Researching React. I set up a server on my computer and ran the app.js file on my phone.
 
-# Total: 2.5 hours
+# Total: 4 hours
