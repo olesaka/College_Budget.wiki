@@ -16,4 +16,4 @@ Created all backlog elements and started research on React Native.
 ### 9/10/2018 (1.5 hours)
 Relearned git basics and began forming structure for repository.
 
-# Total: 5.5 hours
+# Total: 5.0 hours
