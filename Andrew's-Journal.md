@@ -13,7 +13,10 @@ Added to Prospectus
 ### 9/7/2018 (1 hours)
 Created all backlog elements and started research on React Native.
 
-### 9/10/2018 (1.5 hours)
-Relearned git basics and began forming structure for repository.
+### 9/10/2018 (2.0 hours)
+Relearned git basics along with branching and merging.
 
-# Total: 5.0 hours
+### 9/11/2018 (0.5 hours)
+Formatted and Created structure of repository for the team to use
+
+# Total: 6.0 hours
