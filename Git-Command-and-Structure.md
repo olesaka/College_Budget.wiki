@@ -13,3 +13,4 @@
 10. Now you can take a screen shot locally of the files you've staged by typing "$ git commit -m "Message"" where Message is a description of the changes you've made for the files you've staged.
 11.  Finally, you can push changes from your local repository to the remote repository, but this is where we want to make sure we push to the right branch.
 12. Type "$ git push" to push to the Develop branch.  You can now go on github and see your commits in the Develop branch.  Just remember that anything that belongs in Master must go through Develop first.
+13. The next time you want to work, to make sure you are using the most up to date code, type "$ git pull" and your local repository will be updated to what is on the remote repository.  From now on you will only use pull and never clone like we did initially.
