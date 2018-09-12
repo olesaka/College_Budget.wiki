@@ -19,6 +19,6 @@ Relearned git basics along with branching and merging.
 ### 9/11/2018 (0.5 hours)
 Formatted and Created structure of repository for the team to use
 
-### 9/12/2018 (1.5 hours)
+### 9/12/2018 (2.0 hours)
 Finished up git commands wiki and started on Feasibility Study
-# Total: 7.5 hours
+# Total: 8.0 hours
