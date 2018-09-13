@@ -21,4 +21,34 @@ Our repository operates with only two branches: Master and Develop.  The master 
 
 ## Deliverables and Sprint Plan
 
+### Sprint 1
+
+Mobile Development Research: React vs Android Native
+
+Login with Google/Custom Account
+
+Create Database either on MySql Server or Google
+
+Connect to Database/Storage
+
+Prototype login and home screen with test subjects
+
+Create Login Screen Interface
+
+Create Home Budget Interface
+
+### Sprint 2
+
+Allow user to add income
+
+Allow for the creation of Budget Categories
+
+Allow for input per each category
+
+Allow for set time period of each budget section
+
+
+
+### Sprint 3
+
 ## Work Policies
