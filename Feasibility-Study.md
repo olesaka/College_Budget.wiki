@@ -6,6 +6,10 @@ We will be using either JavaScript or Java for our project.  Since none of us ha
 
 ## Frameworks/Libraries/API's
 
+For the android native route we will be using Android Studio because it offers a clean way to not only write and test the Java back end code, but create user interfaces very easily as well which can be very effective for user testing.  It also has a built in virtual machine for testing how the application will work on the specified device whether that be a smart phone or tablet.  The application can be imported locally to your phone for the most realistic testing as well.
+
+For the React native route
+
 ## Code Repository
 Our repository operates with only two branches: Master and Develop.  The master branch will be our production branch and will always contain something that works regardless of whether it is complete.  The development branch contains any code that is currently being worked on.  Because we are a group of three, it is not necessary to have many branches because simplicity is always best.
 
