@@ -45,13 +45,13 @@ Allow for the creation of Budget Categories
 
 Make categories deletable
 
-Allow for input per each category
+Allow for input in each category
 
 Allow for set time period of each budget section
 
 Add Default categories that are removable
 
-Add input for individual expenses
+Add input for individual expenses in each category
 
 ### Sprint 3
 
