@@ -43,12 +43,35 @@ Allow user to add income
 
 Allow for the creation of Budget Categories
 
+Make categories deletable
+
 Allow for input per each category
 
 Allow for set time period of each budget section
 
+Add Default categories that are removable
 
+Add input for individual expenses
 
 ### Sprint 3
+
+Save previous budget's data
+
+Ability to compare spending over time
+
+Easy to view chart/graph for spending history
+
+Graph - budgeted vs spending
+
+Add lock, rollover, and free types for each category
+
+Export a budget history
+
+Ability to edit individual budget categories without affecting total budget
+Allow for unspent money in category to be added to another category
+
+Tap into Card/Google Pay API
+
+Fingerprint authentication
 
 ## Work Policies
