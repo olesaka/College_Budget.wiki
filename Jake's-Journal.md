@@ -10,5 +10,8 @@ Team Meeting to develop the Prospectus due on 9/5.
 ### 8/31/18 (1 hours)
 Worked on the Prospectus, added in my personal experience/expertise as well as several ethical issues and the summary of the project itself.
 
+### 9/13/2018 (4 hours)
+Catching up to Andy and Dan. Installed Git and Android Studio onto both laptop and desktop. Refreshed myself with git using Andy's Wiki. Cloned repository and opened the Android Project in Studio. Beginning "work" in Studio, attempting to gain familiarity with the basics. Playing with layout .xml's and browsing the .java files.
+
 -------------------------------------
-## Total: 2.5 hours
+## Total: 6.5 hours
