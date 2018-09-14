@@ -21,4 +21,8 @@ Formatted and Created structure of repository for the team to use
 
 ### 9/12/2018 (2.0 hours)
 Finished up git commands wiki and started on Feasibility Study
-# Total: 8.0 hours
+
+### 9/13/2018 (1 hours)
+Added Scrum sprint specifics to Feasibility Study along with Framework information.
+
+# Total: 9.0 hours
