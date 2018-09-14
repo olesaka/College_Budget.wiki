@@ -15,6 +15,8 @@ Our repository operates with only two branches: Master and Develop.  The master 
 
 ## Database
 
+Andy can take care of the schema diagram
+
 ## System Organization
 
 ## Protocols
