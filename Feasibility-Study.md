@@ -18,7 +18,9 @@ Our repository operates with only two branches: Master and Develop.  The master 
 Andy can take care of the schema diagram
 
 ## System Organization
+The user will start out by downloading our app off of the play store. Once they have the app downloaded they will be prompted to login with Google which means we have to have contact with Google servers. Depending on the route that we go, the user will either have a default setup of different budgeted areas and have to edit the amounts, or they will be given nothing and then walked through the setup process for a more custom budget. These different settings will affect how the back end works and interacts with the SQL database. All data will be stored in the database and users will be recognized by their google accounts. There will possibly be an option for pulling bank transactions which will obviously have to communicate with the bank servers. The layout is shown below in Figure 1.
 
+Figure 1: System Structure
 ## Protocols
 
 ## Development Environment
