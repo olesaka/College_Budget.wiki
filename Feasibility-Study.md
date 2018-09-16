@@ -24,6 +24,7 @@ Andy can take care of the schema diagram
 ## Development Environment
 
 ## Division of Labor
+We are splitting up our project into back end and front end. Since Dan has been working with user interfaces for most of the summer, he will be putting that together. That shouldn't take too long however since we are using android studio which will just be dragging and dropping. The back end is split into various large components and will be divided between Andrew and Jake. We were thinking that Andrew would take control of the database and Jake would take care of logging in with google. This means there will be a little overlap with Jake working on the front end login page, but Dan will also start working on different back end projects when he finishes the basic UI.
 
 ## Deliverables and Sprint Plan
 
@@ -81,3 +82,4 @@ Tap into Card/Google Pay API
 Fingerprint authentication
 
 ## Work Policies
+We plan to meet at least once a week for go over our project and share what we have worked on and what we are moving to. This will keep everyone up to date and hopefully avoid merge conflicts. As mentioned before in our code repository section, we will be developing in our develop branch and will only push working code to the master. Code can only be deemed working by the consent of another developer. We won't require both developers to see the code just in case someone is on vacation or is otherwise not available. We will however require at least one person to review the code to make sure that we are only pushing clean and working code. 
