@@ -5,7 +5,7 @@ Our startup project is a mobile budget application for college students.  It wil
 We will be using either JavaScript or Java for our project.  Since none of us have experience in mobile development, we decided it would be a good idea to try out two common ones to not only get a better understanding of how the process works as a whole, but what advantages each individual approach offers.
 
 ## Frameworks/Libraries/API's
-For the Android native route we will be using Android Studio because it offers a clean way to not only write and test the Java back end code, but create user interfaces very easily as well which can be very effective for user testing.  It also has a built-in virtual machine for testing how the application will work on the specified device whether that be a smart phone or tablet.  The application can be imported locally to your phone for the most realistic testing as well.
+For the Android native route we will be using Android Studio because it offers a clean way to not only write and test the Java back-end code, but create user interfaces very easily as well which can be very effective for user testing.  It also has a built-in virtual machine for testing how the application will work on the specified device whether, that be a smart phone or tablet.  The application can be imported locally to your phone for the most realistic testing as well.
 
 We decided not to go with the react native route, but it still would have worked. We started a quick project and got a basic form on the main page. We weren't happy with the time it took for the server to process the changes to our saved files and display the new output, which means it takes a long time to test things out. This is made worse by the fact that we would be learning this language so everything we would be doing is testing. Creating user interfaces was similar to CSS and you mix in the JavaScript code into the formatting code. Multiple screens is handled by a navigator, and the idea of components was rather compelling. Components are basic building blocks that can be made into larger building blocks. These would be very nice for creating our budget sections which could all be different variations of a single component.
 
@@ -17,15 +17,15 @@ The database will not only be able to store the budget information for a single 
 ![](http://andy.olesak.com/Database.png) 
 
 ## System Organization
-The user will start out by downloading our app off of the play store. Once they have the app downloaded they will be prompted to login with Google which means we have to have contact with Google servers. Depending on the route that we go, the user will either have a default setup of different budgeted areas and have to edit the amounts, or they will be given nothing and then walked through the setup process for a more custom budget. These different settings will affect how the back end works and interacts with the SQL database. All data will be stored in the database and users will be recognized by their google accounts. There will possibly be an option for pulling bank transactions which will obviously have to communicate with the bank servers. The layout is shown below in Figure 1.
+The user will start out by downloading our app off of the play store. Once they have the app downloaded they will be prompted to log in with Google which means we have to have contact with Google servers. Depending on the route that we go, the user will either have a default setup of different budgeted areas and have to edit the amounts, or they will be given nothing and then walked through the setup process for a more custom budget. These different settings will affect how the back end works and interacts with the SQL database. All data will be stored in the database and users will be recognized by their google accounts. There will possibly be an option for pulling bank transactions which will obviously have to communicate with the bank servers. The layout is shown below in Figure 1.
 
 ![](http://andy.olesak.com/Layout.png)
 
-<center>Figure 1: System Structure</center>
+Figure 1: System Structure
 
 
 ## Development Environment
-The Android native application will be created using Android Studio with a Java back end.  The IDE offers a nice easy to use extension for creating interfaces for users.
+The Android native application will be created using Android Studio with a Java back-end.  The IDE offers a nice easy to use extension for creating interfaces for users.
 
 ## Division of Labor
 We are splitting up our project into back end and front end. Since Dan has been working with user interfaces for most of the summer, he will be putting that together. That shouldn't take too long however since we are using android studio which will just be dragging and dropping. The back end is split into various large components and will be divided between Andrew and Jake. We were thinking that Andrew would take control of the database and Jake would take care of logging in with google. This means there will be a little overlap with Jake working on the front end login page, but Dan will also start working on different back end projects when he finishes the basic UI.
