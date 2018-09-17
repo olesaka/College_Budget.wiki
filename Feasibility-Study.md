@@ -25,6 +25,7 @@ Figure 1: System Structure
 ## Protocols
 
 ## Development Environment
+The Android native application will be created using Android Studio with a Java back end.  The IDE offers a nice easy to use extension for creating interfaces for users.
 
 ## Division of Labor
 We are splitting up our project into back end and front end. Since Dan has been working with user interfaces for most of the summer, he will be putting that together. That shouldn't take too long however since we are using android studio which will just be dragging and dropping. The back end is split into various large components and will be divided between Andrew and Jake. We were thinking that Andrew would take control of the database and Jake would take care of logging in with google. This means there will be a little overlap with Jake working on the front end login page, but Dan will also start working on different back end projects when he finishes the basic UI.
