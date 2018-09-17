@@ -21,7 +21,7 @@ The user will start out by downloading our app off of the play store. Once they 
 
 ![](http://andy.olesak.com/Layout.png)
 
-Figure 1: System Structure
+<center>Figure 1: System Structure</center>
 
 
 ## Development Environment
