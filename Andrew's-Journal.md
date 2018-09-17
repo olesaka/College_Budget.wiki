@@ -25,4 +25,7 @@ Finished up git commands wiki and started on Feasibility Study
 ### 9/13/2018 (1 hours)
 Added Scrum sprint specifics to Feasibility Study along with Framework information.
 
-# Total: 9.0 hours
+### 9/16/2018 (1.5 hours)
+Added to feasibility study and created layout for database table structure so it can be extended to store budget history.
+
+# Total: 10.5 hours
