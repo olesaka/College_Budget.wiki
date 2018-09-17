@@ -13,5 +13,11 @@ Worked on the Prospectus, added in my personal experience/expertise as well as s
 ### 9/13/2018 (4 hours)
 Catching up to Andy and Dan. Installed Git and Android Studio onto both laptop and desktop. Refreshed myself with git using Andy's Wiki. Cloned repository and opened the Android Project in Studio. Beginning "work" in Studio, attempting to gain familiarity with the basics. Playing with layout .xml's and browsing the .java files.
 
+### 9/14/2018 (1 hours)
+Meeting with team to discuss feasibility report. Made final decision to stick with Android Studio for the project. Helped Dan catch up in that regard since he had been playing with React Native.
+
+### 9/16/2018 (2 hours)
+Spending more time in Android Studio. Watching Hello World project tutorials on YouTube. Working on and editing Feasibility Study.
+
 -------------------------------------
-## Total: 6.5 hours
+## Total: 9.5 hours
