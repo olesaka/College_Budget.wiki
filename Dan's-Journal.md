@@ -18,4 +18,13 @@ Learning how to create components and import them in React Native. I also starte
 ### 9/12/2018 (2 hours)
 Fixing some things in my React app so that I have the base layout of the app. Learning the things from Andrews github wiki page.
 
-# Total: 8.5 hours
+### 9/15/2018 (.5 hours)
+Added one of the sections to the feasibility study.
+
+### 9/16/2018 (1 hours)
+Added 2 more sections and created the picture of the system
+
+### 9/17/2018 (.5 hours)
+added a section in the feasibility for react in development environment
+
+# Total: 10.5 hours
