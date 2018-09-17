@@ -28,4 +28,7 @@ Added Scrum sprint specifics to Feasibility Study along with Framework informati
 ### 9/16/2018 (1.5 hours)
 Added to feasibility study and created layout for database table structure so it can be extended to store budget history.
 
-# Total: 10.5 hours
+### 9/17/2018 (1.0 hours)
+Finished up Feasibility slides presentation and double checked corresponding wiki page while adding prototype and testing sections.
+
+# Total: 11.5 hours
