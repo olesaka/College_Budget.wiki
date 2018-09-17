@@ -25,7 +25,7 @@ Figure 1: System Structure
 
 
 ## Development Environment
-The Android native application will be created using Android Studio with a Java back-end.  The IDE offers a nice easy to use extension for creating interfaces for users.  Prototyping with realistic users will be conducted to ensure that the application is fundamentally simple to understand, follow, and use overall.  An example of a possible homes screen layout can be found below in Figure 2.
+The Android native application will be created using Android Studio with a Java back-end.  The IDE offers a nice easy to use extension for creating interfaces for users.  Prototyping with realistic users will be conducted to ensure that the application is fundamentally simple to understand, follow, and use overall.  A few rounds of user testing with changes from user input should allow for an optimal user experience.  An example of a possible homes screen layout can be found below in Figure 2.
 
 ![](http://andy.olesak.com/PrototypeOne.png)
 
