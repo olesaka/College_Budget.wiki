@@ -1,20 +1,18 @@
 ## Overview
-Our startup project is a mobile budget application for college students.  It will include an array of new concepts to every member in the group which will allow us to grow and feed off each other's intuition.  By utilizing Google sign in, usability prototype testing, Database services to track spending, and API's to link up to bank accounts our application will offer users a simple and easy way to manage their finances.
+Our startup project is a mobile budget application for college students.  It will include an array of new concepts to every member in the group which will allow us to grow and feed off each other's intuition.  By utilizing Google sign-in, usability prototype testing, Database services to track spending, and API's to link up to bank accounts our application will offer users a simple and easy way to manage their finances.
 
 ## Languages
 We will be using either JavaScript or Java for our project.  Since none of us have experience in mobile development, we decided it would be a good idea to try out two common ones to not only get a better understanding of how the process works as a whole, but what advantages each individual approach offers.
 
 ## Frameworks/Libraries/API's
+For the Android native route we will be using Android Studio because it offers a clean way to not only write and test the Java back end code, but create user interfaces very easily as well which can be very effective for user testing.  It also has a built-in virtual machine for testing how the application will work on the specified device whether that be a smart phone or tablet.  The application can be imported locally to your phone for the most realistic testing as well.
 
-For the android native route we will be using Android Studio because it offers a clean way to not only write and test the Java back end code, but create user interfaces very easily as well which can be very effective for user testing.  It also has a built in virtual machine for testing how the application will work on the specified device whether that be a smart phone or tablet.  The application can be imported locally to your phone for the most realistic testing as well.
-
-We decided not to go with the react native route, but it still would have worked. We started a quick project and got a basic form on the main page. We weren't happy with the time it took for the server to process the changes to our saved files and display the new output, which means it takes a long time to test things out. This is made worse by the fact that we would be learning this language so everything we would be doing is testing. Creating user interfaces was similar to css and you mix in the javascript code into the formatting code. Multiple screens is handled by a navigator, and the idea of components was rather compelling. Components are basic building blocks that can be made into larger building blocks. These would be very nice for creating our budget sections which could all be different variations of a single component.
+We decided not to go with the react native route, but it still would have worked. We started a quick project and got a basic form on the main page. We weren't happy with the time it took for the server to process the changes to our saved files and display the new output, which means it takes a long time to test things out. This is made worse by the fact that we would be learning this language so everything we would be doing is testing. Creating user interfaces was similar to CSS and you mix in the JavaScript code into the formatting code. Multiple screens is handled by a navigator, and the idea of components was rather compelling. Components are basic building blocks that can be made into larger building blocks. These would be very nice for creating our budget sections which could all be different variations of a single component.
 
 ## Code Repository
 Our repository operates with only two branches: Master and Develop.  The master branch will be our production branch and will always contain something that works regardless of whether it is complete.  The development branch contains any code that is currently being worked on.  Because we are a group of three, it is not necessary to have many branches because simplicity is always best.
 
 ## Database
-
 The database will not only be able to store the budget information for a single time period, but allow for the adaptability to extract transaction information from previous budgets.  While this structure is subject to change, the database will be able to store income, budgeted expenses, individual transactions, categories for those transactions, and time frames.  The follow is our planned database layout.
 ![](http://andy.olesak.com/Database.png) 
 
@@ -23,6 +21,7 @@ The user will start out by downloading our app off of the play store. Once they 
 ![](http://andy.olesak.com/Layout.png)
 
 Figure 1: System Structure
+
 ## Protocols
 
 ## Development Environment
@@ -32,9 +31,7 @@ The Android native application will be created using Android Studio with a Java 
 We are splitting up our project into back end and front end. Since Dan has been working with user interfaces for most of the summer, he will be putting that together. That shouldn't take too long however since we are using android studio which will just be dragging and dropping. The back end is split into various large components and will be divided between Andrew and Jake. We were thinking that Andrew would take control of the database and Jake would take care of logging in with google. This means there will be a little overlap with Jake working on the front end login page, but Dan will also start working on different back end projects when he finishes the basic UI.
 
 ## Deliverables and Sprint Plan
-
 ### Sprint 1
-
 Mobile Development Research: React vs Android Native
 
 Login with Google/Custom Account
@@ -50,7 +47,6 @@ Create Login Screen Interface
 Create Home Budget Interface
 
 ### Sprint 2
-
 Allow user to add income
 
 Allow for the creation of Budget Categories
@@ -66,7 +62,6 @@ Add Default categories that are removable
 Add input for individual expenses in each category
 
 ### Sprint 3
-
 Save previous budget's data
 
 Ability to compare spending over time
