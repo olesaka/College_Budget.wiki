@@ -31,6 +31,8 @@ The Android native application will be created using Android Studio with a Java 
 
 Figure 2. Prototype Home Screen
 
+If we had chosen React to build this app, we could have chosen our own text editor to do our work, i.e. Visual Code, Sublime, VIM, etc. Once React and NPM is installed, we could start up a npm server in our working directory that would read the code. To display the code on a phone, the phone had to be on the same connection then use the QR code to connect to the server. Once connected, the server would send the phone everything it needed to run the app. When we started, it was rewarding to see the changes on a real phone; however, it took a fair amount of time to update from the server to the phone because the server had to recompile the code then send it over the connection.
+
 ## Division of Labor
 We are splitting up our project into back end and front end. Since Dan has been working with user interfaces for most of the summer, he will be putting that together. That shouldn't take too long however since we are using android studio which will just be dragging and dropping. The back end is split into various large components and will be divided between Andrew and Jake. We were thinking that Andrew would take control of the database and Jake would take care of logging in with google. This means there will be a little overlap with Jake working on the front end login page, but Dan will also start working on different back end projects when he finishes the basic UI.
 
