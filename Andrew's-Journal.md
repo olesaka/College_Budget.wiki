@@ -34,4 +34,7 @@ Finished up Feasibility slides presentation and double checked corresponding wik
 ### 9/18/2018 (1.0 hours)
 Looked up documentation for Authentication for Google FireBase in Android Studio.
 
-# Total: 12.5 hours
+### 9/19/2018 (2.0 hours)
+Fixed git repository, created new clean android project, installed google firebase, and began implementing google sign-in
+
+# Total: 14.5 hours
