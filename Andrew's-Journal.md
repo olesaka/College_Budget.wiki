@@ -31,4 +31,7 @@ Added to feasibility study and created layout for database table structure so it
 ### 9/17/2018 (1.0 hours)
 Finished up Feasibility slides presentation and double checked corresponding wiki page while adding prototype and testing sections.
 
-# Total: 11.5 hours
+### 9/18/2018 (1.0 hours)
+Looked up documentation for Authentication for Google FireBase in Android Studio.
+
+# Total: 12.5 hours
