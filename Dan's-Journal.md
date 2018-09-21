@@ -27,4 +27,10 @@ Added 2 more sections and created the picture of the system
 ### 9/17/2018 (.5 hours)
 added a section in the feasibility for react in development environment
 
-# Total: 10.5 hours
+### 9/19/2018 (1 hour)
+started building the category fragment that will be able to be reused and dynamically added to the UI.
+
+### 9/21/2018 (2.5 hours)
+pulled Andrews Google sign in changes and had a lot of git issues that I had to resolve, then I had to get the firebase file and fix some errors before I could even code again.
+
+# Total: 14 hours
