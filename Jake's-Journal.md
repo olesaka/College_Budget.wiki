@@ -19,5 +19,8 @@ Meeting with team to discuss feasibility report. Made final decision to stick wi
 ### 9/16/2018 (2 hours)
 Spending more time in Android Studio. Watching Hello World project tutorials on YouTube. Working on and editing Feasibility Study.
 
+### 9/21/2018 (1 hours)
+Team meeting. Started the process of pulling Andrew's new project and resolving errors. Currently won't build, but Dan figured out the solution, will integrate later.
+
 -------------------------------------
-## Total: 9.5 hours
+## Total: 10.5 hours
