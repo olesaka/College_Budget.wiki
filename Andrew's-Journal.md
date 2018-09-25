@@ -37,4 +37,7 @@ Looked up documentation for Authentication for Google FireBase in Android Studio
 ### 9/19/2018 (2.0 hours)
 Fixed git repository, created new clean android project, installed google firebase, and began implementing google sign-in
 
-# Total: 14.5 hours
+### 9/24/2018 (0.5 hours)
+Successfully finished google sign in.
+
+# Total: 15.0 hours
