@@ -33,4 +33,10 @@ started building the category fragment that will be able to be reused and dynami
 ### 9/21/2018 (2.5 hours)
 pulled Andrews Google sign in changes and had a lot of git issues that I had to resolve, then I had to get the firebase file and fix some errors before I could even code again.
 
-# Total: 14 hours
+### 9/24/2018 (1.5 hours)
+Added some new files for creating rows dynamically. Created the row xml and the scrollwindow xml that contains it and finally put all of that inside of a navigation activity with a pulldown navigation bar.
+
+### 9/26/2018 (2 hours)
+Figured out the problems from git. Turns out a file was added to github before the it was added to the .gitignore file so when it got modified, I was prompted to commit that random file, so I removed it from the project. Then I started working on the finalizing the XML and moving to the backend of the front page.
+
+# Total: 17.5 hours
