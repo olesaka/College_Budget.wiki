@@ -40,4 +40,7 @@ Fixed git repository, created new clean android project, installed google fireba
 ### 9/24/2018 (0.5 hours)
 Successfully finished google sign in.
 
-# Total: 15.0 hours
+### 10/1/2018 (3.0 hours)
+Fixed google sign in for Firebase and was able to allow for other accounts on sign in.
+
+# Total: 18.0 hours
