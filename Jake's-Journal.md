@@ -22,5 +22,11 @@ Spending more time in Android Studio. Watching Hello World project tutorials on 
 ### 9/21/2018 (1 hours)
 Team meeting. Started the process of pulling Andrew's new project and resolving errors. Currently won't build, but Dan figured out the solution, will integrate later.
 
+### 9/26/2018 (2 hours)
+Continued attempt to build and run project. Dan figured out a few helpful tricks that I followed, and with a bit more fiddling on my end, I got the project up and running.
+
+### 10/2/2018 (3 hours)
+Starting the wireframe. Basic layout for each page, page-to-page flow. Hand drawn for now, will make it official once everything is agreed to.
+
 -------------------------------------
-## Total: 10.5 hours
+## Total: 15.5 hours
