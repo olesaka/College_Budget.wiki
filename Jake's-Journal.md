@@ -32,5 +32,6 @@ Starting the wireframe. Basic layout for each page, page-to-page flow. Hand draw
 
 ### 10/3/2018 (1 hours)
 Team meeting to nail down the wireframe. Good ideas all around, successfully came up with a plan of action for page flow and general page layout for every page. Will begin to draft a presentable version for presentation.
--------------------------------------
+
+
 ## Total: 16.5 hours
