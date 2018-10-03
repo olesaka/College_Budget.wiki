@@ -43,4 +43,7 @@ Successfully finished google sign in.
 ### 10/1/2018 (3.0 hours)
 Fixed google sign in for Firebase and was able to allow for other accounts on sign in.
 
-# Total: 18.0 hours
+### 10/2/2018 (0.5 hours)
+Researched more in depth for Firebase database organization
+
+# Total: 18.5 hours
