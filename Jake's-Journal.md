@@ -28,5 +28,7 @@ Continued attempt to build and run project. Dan figured out a few helpful tricks
 ### 10/2/2018 (3 hours)
 Starting the wireframe. Basic layout for each page, page-to-page flow. Hand drawn for now, will make it official once everything is agreed to.
 
+### 10/3/2018 (1 hours)
+Team meeting to nail down the wireframe. Good ideas all around, successfully came up with a plan of action for page flow and general page layout for every page. Will begin to draft a presentable version for presentation.
 -------------------------------------
-## Total: 15.5 hours
+## Total: 16.5 hours
