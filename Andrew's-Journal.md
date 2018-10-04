@@ -46,4 +46,7 @@ Fixed google sign in for Firebase and was able to allow for other accounts on si
 ### 10/2/2018 (0.5 hours)
 Researched more in depth for Firebase database organization
 
-# Total: 18.5 hours
+### 10/3/2018 (3.5 hours)
+Made connection with database and restructured to utilize it the best.  Also added storage of users based on assigned ID.
+
+# Total: 22.0 hours
