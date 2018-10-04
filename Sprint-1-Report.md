@@ -1,34 +1,34 @@
 # Sprint 1 Report
 Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 
-## Introduction
+### Introduction
 
 
-## Intended Progress
-### Application Functionality
+### Intended Progress
+##### Application Functionality
 
-### Database
+##### Database
 
-### UI Design
+##### UI Design
 
-## Progress Reflection
-### Application Functionality
+### Progress Reflection
+##### Application Functionality
 
-### Database
+##### Database
 
-### UI Design
+##### UI Design
 
-## Problems Encountered
-
-
-## Projected Progress
-### Application Functionality
-
-### Database
-
-### UI Design
-
-## Update of Burn Down Chart
+### Problems Encountered
 
 
-## Conclusion
+### Projected Progress
+##### Application Functionality
+
+##### Database
+
+##### UI Design
+
+### Update of Burn Down Chart
+
+
+### Conclusion
