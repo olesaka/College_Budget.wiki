@@ -2,7 +2,7 @@
 Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 
 ### Introduction
-__________________________
+
 
 ### Intended Progress
 ##### Application Functionality
@@ -10,6 +10,7 @@ __________________________
 ##### Database
 
 ##### UI Design
+
 
 ### Progress Reflection
 ##### Application Functionality
@@ -27,6 +28,7 @@ __________________________
 ##### Database
 
 ##### UI Design
+
 
 ### Update of Burn Down Chart
 
