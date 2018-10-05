@@ -33,5 +33,7 @@ Starting the wireframe. Basic layout for each page, page-to-page flow. Hand draw
 ### 10/3/2018 (1 hours)
 Team meeting to nail down the wireframe. Good ideas all around, successfully came up with a plan of action for page flow and general page layout for every page. Will begin to draft a presentable version for presentation.
 
+### 10/4/2018 (.5 hours)
+Set up general outline for Sprint 1 Report. Now it's a simple matter of filling in the blanks.
 
-## Total: 16.5 hours
+## Total: 17 hours
