@@ -5,13 +5,17 @@ Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 Our team is designing a mobile budget application specific to the environment of college students.  The goal is to make it as simple and easy to use by avoiding clutter and reducing the number of clicks.  The application utilizes a Google based framework with a firebase in the backend to control authentication, storage, and tracking of the application’s progress.  It is an Android native application developed in Android Studio in Java.  The following is a description of the first of three sprints.  This sprint was designed to get major components connected and working correctly so that the details of the project could be focused on later.  Without these aspects working now, progress on the project later would be difficult to keep organized.  We will reflect on the various aspects of what was worked on, what went right and wrong, what was completed, and an overview of how we feel we are progressing with the project.
 
 # Intended Progress
-### Application Functionality
+### Firebase
+The backbone of our application is Firebase because it is easy to learn in a relatively short amount of time and takes care of a lot of aspects of our application that we don’t need to worry about.  We wanted to get our application connected to firebase and get familiar with tools and aspects that we might be able to make good use of.  Since our application is “Google” based, having Google Firebase working for us would be extremely helpful to keep everything in sync.
 
 ### Database
 Our goal for the database was to first be able to establish a connection and then be able to add and edit information.  In order to do this we planned to organize the database in the fashion described in our feasibility study in table format.  It would keep track of a single budget for a user.  While it wouldn’t be used until later, having the connection working and the structure of the database present, storing user data later would become much easier.
 
 ### UI Design
 While a lot of setup procedures are going to be worked on, sometimes developers forget that the biggest overlooked aspect of applications that users interact with is the interface.  For this we want to start off simple by creating a few login screens that people could look at and give feedback for what they either did or didn’t like.  After a few iterations we should have one that is user friendly all around.  We also want to create a wireframe to see the flow of the application. By creating this the team could not only decide what the best framework layout should be, but everyone would know the mental layout which would making working on different aspects of the application later for organized.
+
+### Google SignIn
+Google sign in is a huge aspect to be able to use from firebase because it takes care of the authentication for us which means we don’t need to worry about keeping track of passwords at all.  We decided that this would be a great option for us for security reasons and it would give our users a sense or reassurance knowing that Google is a trusted company.  We wanted to be able to allow anyone to sign in using the Google API with our application.  Firebase keeps track of sign in information as well which makes managing it a lot easier.  The basic information provided by the Google API would then be used in the database to distinguish who is logged.
 
 ### Progress Reflection
 ##### Application Functionality
