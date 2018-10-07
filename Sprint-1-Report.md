@@ -50,3 +50,4 @@ Setting up the google sign in portion of the application was probably the most c
 
 
 ### Conclusion
+Overall this sprint went pretty smoothly. No project ever goes entirely according to plan, and even moreso when the project contains so much material that the team knows little-to-nothing about, but there have not been any hurdles yet that we haven't been able to overcome with a bit of time and patience. The most complex bit of working with Google and Firebase has hopefully been completed, so we are looking forward to relatively smooth sailing on that end. Additionally, we have all been slowly figuring out how to handle issues with Github that most teams inevitably run into. As the semester progresses and we add more and more complexity to our application, we recognize that the challenges we will face in the upcoming sprints will likely be more difficult than the ones we have faced as of now, but we believe we have given ourselves a solid foundation to build off of.
