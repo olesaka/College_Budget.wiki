@@ -49,7 +49,7 @@ Researched more in depth for Firebase database organization
 ### 10/3/2018 (3.5 hours)
 Made connection with database and restructured to utilize it the best.  Also added storage of users based on assigned ID.
 
-### 10/5/2018 ()
-Made commit to master for sprint 1 and filled out the introduction along with the 
+### 10/5/2018 (2.5 hours)
+Made commit to master for sprint 1 and filled out the introduction along with the intended progress sections of the sprint 1 report
 
-# Total: 22.0 hours
+# Total: 24.5 hours
