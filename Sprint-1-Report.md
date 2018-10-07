@@ -17,10 +17,12 @@ While a lot of setup procedures are going to be worked on, sometimes developers 
 ### Google SignIn
 Google sign in is a huge aspect to be able to use from firebase because it takes care of the authentication for us which means we don’t need to worry about keeping track of passwords at all.  We decided that this would be a great option for us for security reasons and it would give our users a sense or reassurance knowing that Google is a trusted company.  We wanted to be able to allow anyone to sign in using the Google API with our application.  Firebase keeps track of sign in information as well which makes managing it a lot easier.  The basic information provided by the Google API would then be used in the database to distinguish who is logged.
 
-### Progress Reflection
-##### Application Functionality
+# Progress Reflection
+### Firebase
+The setup for the Firebase account went smoothly for us.  The documentation was self-explanatory and any questions that we had we easily researched and understood.  We figured that this would be the case considering Firebase is growing so much in popularity.  Once we had the application registered we were very happy with how responsive it was.  All the application’s data can be managed right through our team’s online Firebase account.  Also, it took care of all API keys for us and included the necessary functions for us to connect.  The process went as desirably as it could have.
 
-##### Database
+### Database
+Connecting to the database was a little different than we had planned, but not any more difficult by any means.  Firebase not only has its own syntax for working with the database, but a different layout for the database itself that what a SQL database would look like.  Rather than tables, the Firebase database is a real-time hierarchy that works off a root like how directories work in computers.  This tree can continually be built off of and added on to however necessary.  Because it’s so dynamic and responsive, user notifications should have good response times.  Because of its layout we couldn’t set it completely up how we wanted, but we have the outer layout of being able to add users.  Once more of the application is built we will be able to grab the reference to each user directly when they sign in so we only need to work in the section of the database that is relevant to the current user.
 
 ##### UI Design
 
