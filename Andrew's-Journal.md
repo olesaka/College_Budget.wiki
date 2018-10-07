@@ -52,4 +52,7 @@ Made connection with database and restructured to utilize it the best.  Also add
 ### 10/5/2018 (2.5 hours)
 Made commit to master for sprint 1 and filled out the introduction along with the intended progress sections of the sprint 1 report
 
-# Total: 24.5 hours
+### 10/6/2018 (2.0 hours)
+Added to Progress Reflection in Sprint 1 report and created sprint 1 Presentation slides
+
+# Total: 26.5 hours
