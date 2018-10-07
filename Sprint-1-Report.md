@@ -45,7 +45,6 @@ Setting up the google sign in portion of the application was probably the most c
 
 ##### UI Design
 
-
 ### Update of Burn Down Chart
 
 
