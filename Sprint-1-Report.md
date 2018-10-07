@@ -24,10 +24,11 @@ The setup for the Firebase account went smoothly for us.  The documentation was 
 ### Database
 Connecting to the database was a little different than we had planned, but not any more difficult by any means.  Firebase not only has its own syntax for working with the database, but a different layout for the database itself that what a SQL database would look like.  Rather than tables, the Firebase database is a real-time hierarchy that works off a root like how directories work in computers.  This tree can continually be built off of and added on to however necessary.  Because it’s so dynamic and responsive, user notifications should have good response times.  Because of its layout we couldn’t set it completely up how we wanted, but we have the outer layout of being able to add users.  Once more of the application is built we will be able to grab the reference to each user directly when they sign in so we only need to work in the section of the database that is relevant to the current user.
 
+### UI Design
+![](http://andy.olesak.com/Wireframe.png)
+
 ### Google SignIn
 Setting up the google sign in portion of the application was probably the most challenging because of how it is integrated into Firebase.  There is an API for the Google sign in alone and an authentication that is native to Firebase.  Once we realized that we needed to manage both, signing in became easy and convenient.  The API takes care of all of the redirecting for users even if they want to create a new google account within our application.  Having this process makes our app look clean and professional.  Once we were able to allow people to sign in, grabbing the unique ID assigned to each person was fairly straight forward and allowed us to authenticate and track each user.  While it was the most challenging task, it was also the most rewarding.
-
-##### UI Design
 
 ### Problems Encountered
 
