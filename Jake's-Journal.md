@@ -36,4 +36,10 @@ Team meeting to nail down the wireframe. Good ideas all around, successfully cam
 ### 10/4/2018 (.5 hours)
 Set up general outline for Sprint 1 Report. Now it's a simple matter of filling in the blanks.
 
-## Total: 17 hours
+### 10/6/2018 (5 hours)
+Polishing up the wireframe using actual wireframing software (moqups) instead of pencil and paper. Making any last minute revisions to the wireframe as I notice gaps in functionality/convenience.
+
+### 10/7/2018 (2 hours)
+Finishing up final touches on wireframe. Writing Sprint 1 Report.
+
+## Total: 24 hours
