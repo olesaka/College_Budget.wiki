@@ -39,4 +39,9 @@ Added some new files for creating rows dynamically. Created the row xml and the 
 ### 9/26/2018 (2 hours)
 Figured out the problems from git. Turns out a file was added to github before the it was added to the .gitignore file so when it got modified, I was prompted to commit that random file, so I removed it from the project. Then I started working on the finalizing the XML and moving to the backend of the front page.
 
-# Total: 17.5 hours
+### 10/1/2018 (1 hour)
+Started looking into new ways of navigating pages instead of the left side bar I had implemented already.
+
+## 10/7/2018 (2 hours)
+Worked on the Sprint 1 documents.
+# Total: 20.5 hours
