@@ -40,11 +40,11 @@ Setting up the google sign in portion of the application was probably the most c
 
 ### Projected Progress
 ##### Application Functionality
-
+Through sprint 1 our only real goal functionality-wise was to successfully integrate Google login as well as connect to Firebase. We succeeded on both of these tasks, and are looking good on the transition into sprint 2. Our second sprint is where a lot of our application's functionality will be implemented, so getting a strong start during this first sprint was important.
 ##### Database
 
 ##### UI Design
-
+We have designed all of the necessary screens for our application, as well as included outlets for all of the functionality that we are looking to implement. Buttons, screen layout, application flow, and function implementation have all been decided at least at a base level. We have a good idea of how we want our app to look and function, and so from here it is a matter of getting developing a base-level functioning app and then allowing users to test and provide us feedback.
 ### Update of Burn Down Chart
 
 
