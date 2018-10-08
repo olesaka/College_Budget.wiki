@@ -37,8 +37,12 @@ Setting up the google sign in portion of the application was probably the most c
 ### Problems Encountered
 ##### Git
 We had issues to start with git and android studio. We had the .gitignore file but a couple files were added after there was already a file added to git. This meant that every single time you pulled, you pulled this file but couldn't upload your own file to git. These was pretty much the only issue we have had with git and was easily resolved by removing it from our repository.
+
 ##### Firebase
 One issue we had with Firebase would not have been an issue if it were not for the .gitignore file, which means this problem could have been filed under git too. The issue we had was that one major file that had to be downloaded to get Firebase working in android studio was under the .gitignore, which meant that the other two teammates who didn't do Firebase had compile errors because of the missing file. To obtain this file, we first had to interpret what this file even was related too because it doesn't give an error on the line, just the file that is missing. Once we figured out it was Firebase, then we had to log into our google account, go into the Firebase, and download it from there. This fixed the issue.
+
+### Google SignIn
+Signing into google was a little confusing at first because there are actually two things that we need to worry about and we thought that they were one in the same.  One is signing into Google using their API and the other is being authenticated by Firebase.  This means that they essentially get signed in by both, so that when the users wants to sign out, both of these need to be signed out of.  Because we weren't signing out of both, it was causing errors during run time. Once we figured this out, the sign in process became much more straight forward.
 
 ### Projected Progress
 ##### Application Functionality
