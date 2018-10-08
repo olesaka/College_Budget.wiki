@@ -53,7 +53,8 @@ For Sprint 2, we plan to start creating our categories which means we will need 
 
 ### UI Design
 We have designed all of the necessary screens for our application, as well as included outlets for all of the functionality that we are looking to implement. Buttons, screen layout, application flow, and function implementation have all been decided at least at a base level. We have a good idea of how we want our app to look and function, and so from here it is a matter of getting developing a base-level functioning app and then allowing users to test and provide us feedback. The UI for sprint one was expected to get the login screen done and that was completed. Major components of the UI are already built to make sure that most of our expectations are able to be met, for example, the budget rows and being able to dynamically create them while still being able to reference them individually.
-### Update of Burn Down Chart
+
+# Update of Burn Down Chart
 ![](http://andy.olesak.com/BurndownSprint1.png)
 
 # Conclusion
