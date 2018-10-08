@@ -42,6 +42,9 @@ Figured out the problems from git. Turns out a file was added to github before t
 ### 10/1/2018 (1 hour)
 Started looking into new ways of navigating pages instead of the left side bar I had implemented already.
 
+### 10/3/2018 (1 hour)
+Team meeting concerning possible layouts of the project.
+
 ## 10/7/2018 (2 hours)
 Worked on the Sprint 1 documents.
-# Total: 20.5 hours
+# Total: 21.5 hours
