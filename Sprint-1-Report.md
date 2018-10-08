@@ -46,7 +46,7 @@ Signing into google was a little confusing at first because there are actually t
 
 # Projected Progress
 ### Application Functionality
-Through sprint 1 our only real goal functionality-wise was to successfully integrate Google login as well as connect to Firebase. We succeeded on both of these tasks, and are looking good on the transition into sprint 2. Our second sprint is where a lot of our application's functionality will be implemented, so getting a strong start during this first sprint was important. 
+For sprint 1 our only real goal for functionality was to successfully integrate Google login as well as connect to Firebase. We succeeded on both of these tasks, and are looking good on the transition into sprint 2. Our second sprint is where a lot of our application's functionality will be implemented, so getting a strong start during this first sprint was important. 
 
 ### Database
 For Sprint 2, we plan to start creating our categories which means we will need to start making database entries for categories. Also, we will need entries for each of our line items and what category they refer to. Since the database is already connected to, we need only created the structure for the database and start creating our calls for making new entries: categories and line items.
