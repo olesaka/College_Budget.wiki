@@ -55,4 +55,7 @@ Made commit to master for sprint 1 and filled out the introduction along with th
 ### 10/6/2018 (2.0 hours)
 Added to Progress Reflection in Sprint 1 report and created sprint 1 Presentation slides
 
-# Total: 26.5 hours
+### 10/17/2018 (2.0 hours)
+Changed Activity to move to the home page and set up outline for database references.
+
+# Total: 28.5 hours
