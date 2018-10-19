@@ -58,4 +58,7 @@ Added to Progress Reflection in Sprint 1 report and created sprint 1 Presentatio
 ### 10/17/2018 (2.0 hours)
 Changed Activity to move to the home page and set up outline for database references.
 
-# Total: 28.5 hours
+### 10/19/2018 (2.5 hours)
+Added methods to add to database and allow user to add a category with a dialog box.
+
+# Total: 31 hours
