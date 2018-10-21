@@ -62,6 +62,6 @@ Changed Activity to move to the home page and set up outline for database refere
 Added methods to add to database and allow user to add a category with a dialog box.
 
 ### 10/20/2018 (2.0 hours)
-Completed using asynchronous database calls to update home page data. 
+Able to use asynchronous database calls to update home page data. 
 
 # Total: 33 hours
