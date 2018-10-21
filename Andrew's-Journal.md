@@ -64,4 +64,7 @@ Added methods to add to database and allow user to add a category with a dialog 
 ### 10/20/2018 (2.0 hours)
 Able to use asynchronous database calls to update home page data. 
 
-# Total: 33 hours
+### 10/21/2018 (1 hours)
+Able to dynamically add to screen when new category is added.
+
+# Total: 34 hours
