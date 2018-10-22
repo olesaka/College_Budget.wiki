@@ -64,7 +64,7 @@ Added methods to add to database and allow user to add a category with a dialog 
 ### 10/20/2018 (2.0 hours)
 Able to use asynchronous database calls to update home page data. 
 
-### 10/21/2018 (2.5 hours)
-Able to dynamically add to screen when new category is added.  Added scrollable view and started transactions activity.
+### 10/21/2018 (3 hours)
+Able to dynamically add to screen when new category is added.  Added scrollable view and started transactions activity. Debugged git issue.
 
-# Total: 35.1 hours
+# Total: 36 hours
