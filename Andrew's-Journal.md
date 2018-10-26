@@ -67,4 +67,7 @@ Able to use asynchronous database calls to update home page data.
 ### 10/21/2018 (3 hours)
 Able to dynamically add to screen when new category is added.  Added scrollable view and started transactions activity. Debugged git issue.
 
-# Total: 36 hours
+### 10/26/2018 (1.5 hours)
+Added default categories and set up deletion option of a category.
+
+# Total: 37.5 hours
