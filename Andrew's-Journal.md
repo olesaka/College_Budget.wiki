@@ -70,4 +70,7 @@ Able to dynamically add to screen when new category is added.  Added scrollable 
 ### 10/26/2018 (1.5 hours)
 Added default categories and set up deletion option of a category.
 
-# Total: 37.5 hours
+### 10/27/2018 (0.5 hours)
+Finished up delete button functionality
+
+# Total: 38 hours
