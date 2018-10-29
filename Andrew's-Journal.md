@@ -76,4 +76,7 @@ Finished up delete button functionality and added buttons for category selection
 ### 10/28/2018 (1.0 hours)
 Linked dynamic category buttons to activity change and added back button from transactions activity.
 
-# Total: 40 hours
+### 10/29/2018 (1.5 hours)
+Ability to add transactions per category, added income in database and on screen, and changed color of category buttons to blue.
+
+# Total: 41.5 hours
