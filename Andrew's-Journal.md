@@ -73,4 +73,7 @@ Added default categories and set up deletion option of a category.
 ### 10/27/2018 (1.5 hours)
 Finished up delete button functionality and added buttons for category selection and add transaction.
 
-# Total: 39 hours
+### 10/28/2018 (1.0 hours)
+Linked dynamic category buttons to activity change and added back button from transactions activity.
+
+# Total: 40 hours
