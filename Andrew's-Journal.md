@@ -82,4 +82,7 @@ Ability to add transactions per category, added income in database and on screen
 ### 10/30/2018 (2.0 hours)
 Added ability to view all transaction in scrollview and also added spent and budget values to transactions screen.  Included option to change budget for specific category as well.
 
-# Total: 43.5 hours
+### 10/31/2018 ( 1.5 hours)
+Broke up Refresh method into sub-functions for readability, hooked up total budget view, added total spent, and got each individual category budget and total spent in each to be reactive.
+
+# Total: 45 hours
