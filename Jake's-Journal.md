@@ -45,7 +45,9 @@ Finishing up final touches on wireframe. Writing Sprint 1 Report.
 ### 10/29/2018 (1 hour)
 Got the app correctly working. Dan figured out that we each need an SHA-1 key in the database in order to access it successfully
 
-### 10/30/2018 (2.5 hours)
+### 10/30/2018 (4 hours)
 The app broke for me. Spent about an hour attempting to fix, but was unsuccessful. Spent the rest of the time improving several files as well as merging a conflict in transaction_line.xml that was caused by Andy and I both committing it as a new file within 15min of each other.
 
-## Total: 27.5 hours
+update: got app running in emulator ~50% of the time. No clue what's making it fail half of the time. I was able to create a dialog box for adding transactions to categories. Has a description text input (currently does nothing) and an amount decimal input (adds new transaction to database with correct category and input amount).
+
+## Total: 29.5 hours
