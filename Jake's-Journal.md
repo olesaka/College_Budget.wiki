@@ -42,4 +42,10 @@ Polishing up the wireframe using actual wireframing software (moqups) instead of
 ### 10/7/2018 (2 hours)
 Finishing up final touches on wireframe. Writing Sprint 1 Report.
 
-## Total: 24 hours
+### 10/29/2018 (1 hour)
+Got the app correctly working. Dan figured out that we each need an SHA-1 key in the database in order to access it successfully
+
+### 10/30/2018 (2.5 hours)
+The app broke for me. Spent about an hour attempting to fix, but was unsuccessful. Spent the rest of the time improving several files as well as merging a conflict in transaction_line.xml that was caused by Andy and I both committing it as a new file within 15min of each other.
+
+## Total: 27.5 hours
