@@ -79,4 +79,7 @@ Linked dynamic category buttons to activity change and added back button from tr
 ### 10/29/2018 (1.5 hours)
 Ability to add transactions per category, added income in database and on screen, and changed color of category buttons to blue.
 
-# Total: 41.5 hours
+### 10/30/2018 (2.0 hours)
+Added ability to view all transaction in scrollview and also added spent and budget values to transactions screen.  Included option to change budget for specific category as well.
+
+# Total: 43.5 hours
