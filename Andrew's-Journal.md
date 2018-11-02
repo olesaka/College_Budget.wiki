@@ -88,4 +88,7 @@ Broke up Refresh method into sub-functions for readability, hooked up total budg
 ### 11/1/2018 (3.0 hours)
 Started to set up updated on home screen for added transaction.  Finished home screen update for transaction, spent, and left over.  Also added manual input for income along with numerical input for dialog boxes when appropriate.  Corrected user interface errors.
 
-# Total: 48 hours
+### 11/2/2018 (2.0 hours)
+Added to Sprint 2 report and linked transaction descriptions to database and category screens.  Added color to buttons and dollar signs to monetary amounts.
+
+# Total: 50 hours
