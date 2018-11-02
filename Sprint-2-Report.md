@@ -11,6 +11,9 @@ A large portion of sprint two involves interaction with the real-time database. 
 ### User Interface
 The other major aspect of sprint two is creating the user interface.  Programming in android studio is new enough which means that creating an extensive layout will present a challenge.  Aside from buttons and text fields, we would like to create a nice-looking interface with scroll view.  That means more research will need to be conducted so that we can use more intricate forms of user interface objects.  The biggest concerns we have is the ability to add objects to the screen dynamically since we would like to project rows of data for category information and transaction history.  Up until this point we have only added items statically in XML, so programmatically adding items should not only be a good learning curve but result in a responsive user screen.
 
+### Frontend vs Backend
+The combination of using both the front end and backend together effectively is another part of sprint 2 that we would like to go smoothly.  With multiple components on each page, proper variable naming will be key to understanding the full scope of the project.  A piece that could be difficult to get working how we want is the exchange of data between the two.  Every dollar amount will be of type string and these all need to be converted to doubles and integers when they are retrieved for calculation.  Then, they will need to go back to strings with the dollar format.  Avoiding runtime exceptions and null pointer errors will be a major goal in the scope of interacting between the frontend and backend.
+
 # Progress Reflection
 
 # Problems Encountered
