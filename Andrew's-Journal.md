@@ -85,7 +85,7 @@ Added ability to view all transaction in scrollview and also added spent and bud
 ### 10/31/2018 ( 1.5 hours)
 Broke up Refresh method into sub-functions for readability, hooked up total budget view, added total spent, and got each individual category budget and total spent in each to be reactive.
 
-### 11/1/2018 (1.0 hours)
-Started to set up updated on home screen for added transaction
+### 11/1/2018 (2.0 hours)
+Started to set up updated on home screen for added transaction.  Finished home screen update for transaction, spent, and left over.  Also added manual input for income along with numerical input for dialog boxes when appropriate.
 
-# Total: 46 hours
+# Total: 47 hours
