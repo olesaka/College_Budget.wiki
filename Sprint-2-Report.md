@@ -8,6 +8,9 @@ While the first iteration of our project was to get everything connected and wor
 ### Database
 A large portion of sprint two involves interaction with the real-time database.  Because it is a hierarchical layout, the organizational aspect couldn’t be completed in Sprint 1 and will need to be completed progressively as the application gets built.   More intricate forms of reading from the database will need to be accomplished as well especially as more user data gets written to it.  This could be slightly difficult because all calls to the database run asynchronously so the data can only be used inside of the call to the database and not outside like normal.  Keeping this organized will the key to having an easily maintainable database to work with.
 
+### User Interface
+The other major aspect of sprint two is creating the user interface.  Programming in android studio is new enough which means that creating an extensive layout will present a challenge.  Aside from buttons and text fields, we would like to create a nice-looking interface with scroll view.  That means more research will need to be conducted so that we can use more intricate forms of user interface objects.  The biggest concerns we have is the ability to add objects to the screen dynamically since we would like to project rows of data for category information and transaction history.  Up until this point we have only added items statically in XML, so programmatically adding items should not only be a good learning curve, but result in a responsive user screen.
+
 # Progress Reflection
 
 # Problems Encountered
