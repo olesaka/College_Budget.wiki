@@ -15,6 +15,8 @@ The other major aspect of sprint two is creating the user interface.  Programmin
 The combination of using both the front end and backend together effectively is another part of sprint 2 that we would like to go smoothly.  With multiple components on each page, proper variable naming will be key to understanding the full scope of the project.  A piece that could be difficult to get working how we want is the exchange of data between the two.  Every dollar amount will be of type string and these all need to be converted to doubles and integers when they are retrieved for calculation.  Then, they will need to go back to strings with the dollar format.  Avoiding runtime exceptions and null pointer errors will be a major goal in the scope of interacting between the frontend and backend.
 
 # Progress Reflection
+### Database
+Since the database had to be developed as the project was built, organizing the database was slightly difficult, but maintainable.  Once we understood that adding anything new to the database could affect how we are accessing other aspects, our approach became much smoother.  Overall, we were able to successfully build our hierarchical database and interact well with it.  Since we had to add items to the database as we included them in the project the database continually got deeper with data.  Extracting all this information at first to refresh the home page was fairly straightforward, but when all components were completed, our refresh method needed to be broken up into many subfunctions just so that everything was readable. 
 
 # Problems Encountered
 
