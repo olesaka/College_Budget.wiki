@@ -25,6 +25,9 @@ Since the database had to be developed as the project was built, organizing the 
 ### User Interface
 While the user interface is functional and looks pretty good, we had hopes sprucing it up a little more than we did.  However, final touches can easily be made later.  We were happy with some of the language aspects that we were able to utilize to make our application more dynamic.  The scroll view for categories was probably our best discovery along with the input dialog boxes when entering in data.  These boxes defaulted to the correct style of input depending on what the user wanted to enter.  Monetary amounts for example showed only numbers as input.  Overall, our user interface progress was good considering that we did hardly any of it in sprint 1, but our backend organization of it was laid out very nice and will contributed to the extendibility of the project.
 
+### Frontend vs Backend
+Interacting between the frontend and backend components went smoothly for the most part.  There were a few hiccups here and there but identifying static UI items programmatically was straight forward.  When we had to connect to dynamically created items it was a little more challenging.  Since any function that interacted with the database needed to be run asynchronously, it was hard to always get references to UI objects to update them.  Using object identifiers, we were able to eliminate much of these issues and overcome any major obstacles.  The other piece that we did well with was switching between string numbers on the UI and double values to do calculations with.
+
 
 # Problems Encountered
 
