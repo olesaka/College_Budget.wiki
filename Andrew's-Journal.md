@@ -91,4 +91,7 @@ Started to set up updated on home screen for added transaction.  Finished home s
 ### 11/2/2018 (2.0 hours)
 Added to Sprint 2 report and linked transaction descriptions to database and category screens.  Added color to buttons and dollar signs to monetary amounts.
 
-# Total: 50 hours
+### 11/3/2018 (1.0 hours)
+Continued working on sprint 2 report.
+
+# Total: 51 hours
