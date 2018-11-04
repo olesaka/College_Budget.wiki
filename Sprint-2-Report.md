@@ -30,8 +30,6 @@ Interacting between the frontend and backend components went smoothly for the mo
 
 ### Single Budget
 We would consider our goal of creating a single budget a success.  Our application could be used by the average person to track and manage the financials at a base, but functioning level.  While the project is not complete, programming actual budgeting features really made it come to life.  The only aspect that we ran out of time for was allowing the user to select the time period of each budget such as two or four week intervals.  Other than this, the overall budget application is progressing nicely with the need for only a few touch ups here and there.
-![](http://andy.olesak.com/HomeScreen.png)
-![](http://andy.olesak.com/TransactionScreen.png)
 
 # Problems Encountered
 We had a few issues with updating our database. When then database was updated, the accounts had to be remade otherwise their database entries would no longer be up to date. This wouldn't have been that bad if the data had just been missing or related fields to the new data wouldn't function correctly, but this actually resulted in crashes that blocked us from logging in. This took a little bit to debug. Another problem we encountered was having our SHA-1 keys enabled for the firebase account to recognize our computers. The error that resulted was once again not very helpful, just like when our google-services file was missing. The fix was as easy as pasting our SHA-1 key into the firebase accounts recognizable SHA-1 key field.
