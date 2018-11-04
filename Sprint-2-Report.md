@@ -22,6 +22,10 @@ The high-level goal of sprint 2 is to create a fully working single budget appli
 ### Database
 Since the database had to be developed as the project was built, organizing the database was slightly difficult, but maintainable.  Once we understood that adding anything new to the database could affect how we are accessing other aspects, our approach became much smoother.  Overall, we were able to successfully build our hierarchical database and interact well with it.  Since we had to add items to the database as we included them in the project the database continually got deeper with data.  Extracting all this information at first to refresh the home page was fairly straightforward, but when all components were completed, our refresh method needed to be broken up into many subfunctions just so that everything was readable. 
 
+### User Interface
+While the user interface is functional and looks pretty good, we had hopes sprucing it up a little more than we did.  However, final touches can easily be made later.  We were happy with some of the language aspects that we were able to utilize to make our application more dynamic.  The scroll view for categories was probably our best discovery along with the input dialog boxes when entering in data.  These boxes defaulted to the correct style of input depending on what the user wanted to enter.  Monetary amounts for example showed only numbers as input.  Overall, our user interface progress was good considering that we did hardly any of it in sprint 1, but our backend organization of it was laid out very nice and will contributed to the extendibility of the project.
+
+
 # Problems Encountered
 
 # Projected Progress
