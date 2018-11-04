@@ -30,8 +30,8 @@ Interacting between the frontend and backend components went smoothly for the mo
 
 ### Single Budget
 We would consider our goal of creating a single budget a success.  Our application could be used by the average person to track and manage the financials at a base, but functioning level.  While the project is not complete, programming actual budgeting features really made it come to life.  The only aspect that we ran out of time for was allowing the user to select the time period of each budget such as two or four week intervals.  Other than this, the overall budget application is progressing nicely with the need for only a few touch ups here and there.
-<img src="http://andy.olesak.com/HomeScreen.png" width="48">
-<img src="http://andy.olesak.com/TransactionScreen.png" width="48">
+<img src="http://andy.olesak.com/HomeScreen.png" width="75">
+<img src="http://andy.olesak.com/TransactionScreen.png" width="75">
 ![](http://andy.olesak.com/HomeScreen.png)
 ![](http://andy.olesak.com/TransactionScreen.png)
 # Problems Encountered
