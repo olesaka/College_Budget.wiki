@@ -28,6 +28,8 @@ While the user interface is functional and looks pretty good, we had hopes spruc
 ### Frontend vs Backend
 Interacting between the frontend and backend components went smoothly for the most part.  There were a few hiccups here and there but identifying static UI items programmatically was straight forward.  When we had to connect to dynamically created items it was a little more challenging.  Since any function that interacted with the database needed to be run asynchronously, it was hard to always get references to UI objects to update them.  Using object identifiers, we were able to eliminate much of these issues and overcome any major obstacles.  The other piece that we did well with was switching between string numbers on the UI and double values to do calculations with.
 
+### Single Budget
+We would consider our goal of creating a single budget a success.  Our application could be used by the average person to track and manage the financials at a base, but functioning level.  While the project is not complete, programming actual budgeting features really made it come to life.  The only aspect that we ran out of time for was allowing the user to select the time period of each budget such as two or four week intervals.  Other than this, the overall budget application is progressing nicely with the need for only a few touch ups here and there.
 
 # Problems Encountered
 
