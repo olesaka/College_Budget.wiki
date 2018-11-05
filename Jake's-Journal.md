@@ -42,12 +42,18 @@ Polishing up the wireframe using actual wireframing software (moqups) instead of
 ### 10/7/2018 (2 hours)
 Finishing up final touches on wireframe. Writing Sprint 1 Report.
 
-### 10/29/2018 (1 hour)
+## 10/08/2018: Beginning of Sprint 2
+
+### 10/28/2018 (2 hours)
 Got the app correctly working. Dan figured out that we each need an SHA-1 key in the database in order to access it successfully
 
-### 10/30/2018 (4 hours)
-The app broke for me. Spent about an hour attempting to fix, but was unsuccessful. Spent the rest of the time improving several files as well as merging a conflict in transaction_line.xml that was caused by Andy and I both committing it as a new file within 15min of each other.
+### 10/29/2018 (4 hours)
+The app broke for me. Spent about 2 hours attempting to fix, but was unsuccessful. Spent the rest of the time improving several files as well as merging a conflict in transaction_line.xml that was caused by Andy and I both committing it as a new file within 15min of each other.
 
-update: got app running in emulator ~50% of the time. No clue what's making it fail half of the time. I was able to create a dialog box for adding transactions to categories. Has a description text input (currently does nothing) and an amount decimal input (adds new transaction to database with correct category and input amount).
+### 10/30/2018 (3 hours)
+got app running in emulator ~50% of the time. No clue what's making it fail half of the time. I was able to create a dialog box for adding transactions to categories. Has a description text input (currently does nothing) and an amount decimal input (adds new transaction to database with correct category and input amount).
 
-## Total: 29.5 hours
+### 11/04/2018 (2 hours)
+Worked on sprint report.
+
+## Total: 35 hours
