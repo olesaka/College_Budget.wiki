@@ -41,6 +41,8 @@ We had a few issues with updating our database. When then database was updated, 
 # Projected Progress
 We fulfilled the major milestones that we set for ourselves. We have have a fully functional budget app just like we had anticipated; however, the functional UI that we got working for sprint 2 was not as refined as we had envisioned for this sprint. This is not a major setback by any means since the final sprint is for sprucing up the UI anyways as well as adding additional features. Overall, we are on course for Sprint 3 and look to be able to get the major goals we set accomplished. If the UI continues to be this difficult, we could see there having to be cutbacks in the minor features of Sprint 3 so that we have more time to refine the UI.
 
+Sprint 3 will consist of advanced features of the application such has storing budget histories and comparing data between.  Included will also be the ability to manage budgets by allocating money in various areas between budgets.  Finally, we have two stretch goals of using fingerprint authentication and tapping into a bank API so categories automatically get updated.
+
 # Update of burn down chart
 
 # Conclusion
