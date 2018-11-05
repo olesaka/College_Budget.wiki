@@ -94,4 +94,7 @@ Added to Sprint 2 report and linked transaction descriptions to database and cat
 ### 11/3/2018 (1.0 hours)
 Continued working on sprint 2 report.
 
-# Total: 51 hours
+### 11/4/2018 (4.0 hours)
+Made adjustments to UI components and monetary formats.  Created Demo video.  Added to Sprint 2 report. Created sprint 1 presentation.
+
+# Total: 55 hours
