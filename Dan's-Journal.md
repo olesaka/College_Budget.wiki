@@ -47,4 +47,12 @@ Team meeting concerning possible layouts of the project.
 
 ## 10/7/2018 (2 hours)
 Worked on the Sprint 1 documents.
+
+## 10/15/2018 (1.5 hours)
+Preliminary research into the homepage as three windows and a slide between the 3.
+
+##10/17/2018 (1 hour)
+Started on the code for the swipe between screens.
+
+##
 # Total: 21.5 hours
