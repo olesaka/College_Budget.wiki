@@ -48,11 +48,28 @@ Team meeting concerning possible layouts of the project.
 ## 10/7/2018 (2 hours)
 Worked on the Sprint 1 documents.
 
-## 10/15/2018 (1.5 hours)
+## 10/8/2018 (1.5 hours)
 Preliminary research into the homepage as three windows and a slide between the 3.
 
-##10/17/2018 (1 hour)
-Started on the code for the swipe between screens.
+##10/9/2018 (1 hour)
+Started on the code for the swipe between screens, however this was dropped.
 
-##
-# Total: 21.5 hours
+##10/22/2018 (2 hours)
+fixing merge conflicts and attempting to bypass google sign in
+
+##10/24/2018 (1.5 hours) 
+looked into some weird compile errors that came down to strings missing in our string xml file
+
+##10/25/2018 (3 hours)
+Set up Android studio on my home computer as well as created a category class and started adding rows dynamically inside methods that Andrew made on page refresh.
+
+##10/29/2018 (3 hours)
+worked on the aesthetics of the xml files of our gui and also resolved some conflicts.
+
+##10/31/3018 (2 hours)
+Created borders for our sections in each of our pages as well as changed some colorings of buttons.
+
+##11/4/2018 (2 hours)
+Worked on the Sprint 2 report
+
+# Total: 37.5 hours
