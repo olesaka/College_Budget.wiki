@@ -97,4 +97,7 @@ Continued working on sprint 2 report.
 ### 11/4/2018 (4.0 hours)
 Made adjustments to UI components and monetary formats.  Created Demo video.  Added to Sprint 2 report. Created sprint 1 presentation.
 
-# Total: 55 hours
+### 11/7/2018 (1.5 hours)
+Added ability to store a copy of the current budget as history and started on time period of budget ability.
+
+# Total: 56.5 hours
