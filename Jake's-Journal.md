@@ -59,11 +59,16 @@ Worked on sprint report.
 ## 11/05/2018: Beginning of Sprint 3
 
 ### 11/06/2018 (4 hours)
-Having tons of issues with Android Studio and running the app. Emulator and phone will not run the app at all. I have tried clearing AS' cache, made sure AS was fully updated including all drivers being used, I fully uninstalled and reinstalled AS, entirely removed the project from my computer and pulled all fresh files from GitHub, and nothing has worked. I have gotten hooked up with an Android tablet that I can use for development. Will arrive tomorrow, I'll attempt to run the app on it as a last ditch effort.
+Having tons of issues with Android Studio and running the app. Emulator and phone will not run the app at all. I have tried clearing AS' cache, made sure AS was fully updated including all drivers being used, I fully uninstalled and reinstalled AS, entirely removed the project from my computer and pulled all fresh files from GitHub, and nothing has worked.
 
 ### 11/07/2018 (2 hours)
-More of the same. Got the tablet and as I suspected the app didn't work. This fully confirms to me that the issue lies with either my computer, or some sort of setting in AS that has gotten changed somehow. This is horribly frustrating. Additionally, after reinstalling AS for the second time, AS seems to be incorrectly reading file contents. For example, I tried to open and look at AndroidManifest.xml and when the file opened in AS, part of the contents of Category.java appeared. This is happening with several files. When I open the files from the Windows' File Explorer using Notepad++, the file contents match what I would expect them to be. I'm clueless about anything that's going on, and all I seem to be doing is breaking things further.
+This is horribly frustrating. After reinstalling AS for the second time, AS seems to be incorrectly reading file contents. For example, I tried to open and look at AndroidManifest.xml and when the file opened in AS, part of the contents of Category.java appeared. This is happening with several files. When I open the files from the Windows' File Explorer using Notepad++, the file contents match what I would expect them to be. I'm clueless about anything that's going on, and all I seem to be doing is breaking things further.
+
+I have gotten hooked up with an Android tablet that I can use for development. Will arrive tomorrow, I'll attempt to run the app on it as a last ditch effort.
+
+### 11/08/2018 (3 hours)
+More of the same. Got the tablet and as I suspected the app didn't work. This fully confirms to me that the issue lies with either my computer, or some sort of setting in AS that has gotten changed somehow (not mentioning the file loading problem).
 
 I have taken videos of all 3 devices failing to run the app, as well as the incorrect file loading to show Dan and Andy. If I can't figure out anything by the end of the weekend, I will just have to start using the CIS labs to develop in and hopefully things will work for me there and I'll just live in Mackinaw for a couple weeks.
 
-## Total: 41 hours
+## Total: 44 hours
