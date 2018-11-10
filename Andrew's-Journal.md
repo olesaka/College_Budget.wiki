@@ -100,4 +100,7 @@ Made adjustments to UI components and monetary formats.  Created Demo video.  Ad
 ### 11/7/2018 (1.5 hours)
 Added ability to store a copy of the current budget as history and started on time period of budget ability.
 
-# Total: 56.5 hours
+### 11/9/2018 (3.5 hours)
+Team meeting to discuss sprint 3 jobs.  Set up full functionality to copy current budget to a history of budgets with included data for easier extraction.
+
+# Total: 60 hours
