@@ -71,4 +71,7 @@ More of the same. Got the tablet and as I suspected the app didn't work. This fu
 
 I have taken videos of all 3 devices failing to run the app, as well as the incorrect file loading to show Dan and Andy. If I can't figure out anything by the end of the weekend, I will just have to start using the CIS labs to develop in and hopefully things will work for me there and I'll just live in Mackinaw for a couple weeks.
 
-## Total: 44 hours
+### 11/12/2018 (4 hours)
+Fully set up development environment on family desktop. App on tablet and Android Studio bugs that I had on my own machine seem to be gone for now. Added a Sign Out item to options, as well as a SettingsActivity to the Settings option. activity_settings.xml contains an "Export..." option as well as a "Dark Mode" switch. However, everything is currently nonfunctional except navigation to the Settings page itself.
+
+## Total: 48 hours
