@@ -106,4 +106,7 @@ Team meeting to discuss sprint 3 jobs.  Set up full functionality to copy curren
 ### 11/12/2018 (1.5 hours)
 Created lock button and added functionality for it.
 
-# Total: 61.5 hours
+### 11/14/2018 (1.5 hours)
+Updated Lock functionality, found better alternative for saving previous budgets, and created outline for Jake to export budget history CSV.
+
+# Total: 63 hours
