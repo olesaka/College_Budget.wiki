@@ -109,4 +109,7 @@ Created lock button and added functionality for it.
 ### 11/14/2018 (1.5 hours)
 Updated Lock functionality, found better alternative for saving previous budgets, and created outline for Jake to export budget history CSV.
 
-# Total: 63 hours
+### 11/16/2018 (2.5 hours)
+Reverted old locking mechanism and implemented lock for each category.  Also added check when adding new transactions that they aren't more than the budgeted for that category.
+
+# Total: 65.5 hours
