@@ -74,4 +74,7 @@ I have taken videos of all 3 devices failing to run the app, as well as the inco
 ### 11/12/2018 (4 hours)
 Fully set up development environment on family desktop. App on tablet and Android Studio bugs that I had on my own machine seem to be gone for now. Added a Sign Out item to options, as well as a SettingsActivity to the Settings option. activity_settings.xml contains an "Export..." option as well as a "Dark Mode" switch. However, everything is currently nonfunctional except navigation to the Settings page itself.
 
-## Total: 48 hours
+### 11/16/2018 (2.5 hours)
+Starting work on the sign out functionality for google sign-in. Currently does not work correctly, crashes when "Sign Out" is tapped, but I think I'm close. Might have Andy take a peak since he is far more familiar with google sign in services.
+
+## Total: 50.5 hours
