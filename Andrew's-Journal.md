@@ -112,4 +112,7 @@ Updated Lock functionality, found better alternative for saving previous budgets
 ### 11/16/2018 (2.5 hours)
 Reverted old locking mechanism and implemented lock for each category.  Also added check when adding new transactions that they aren't more than the budgeted for that category.
 
-# Total: 65.5 hours
+### 11/18/2018 (0.5 hours)
+Fixed category lock to set on initial opening.
+
+# Total: 66 hours
