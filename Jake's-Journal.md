@@ -77,4 +77,7 @@ Fully set up development environment on family desktop. App on tablet and Androi
 ### 11/16/2018 (2.5 hours)
 Starting work on the sign out functionality for google sign-in. Currently does not work correctly, crashes when "Sign Out" is tapped, but I think I'm close. Might have Andy take a peak since he is far more familiar with google sign in services.
 
-## Total: 50.5 hours
+### 11/17/2018 (3 hours)
+Started on the Budget Overflow logic. The idea is that we want to offer a system where if someone is going to go over budget in a particular category, they can have the option to pull some funding from another category in order to prevent surpassing the original category's limit. I integrated the logic that handles properly calculating the amount of excess spending, and gives the user the option to choose from all or only a single unlocked category to pull from. I still need to add logic that will prevent Category 1 from pulling money out of Category 2 and sending Category 2 past budget. I also need to integrate the option for the user to not pull from any category and simply allow the budget to overflow.
+
+## Total: 53.5 hours
