@@ -1,1 +1,4 @@
-# Sprint Report 3
+# Sprint 3 Report
+Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
+
+# Introduction
