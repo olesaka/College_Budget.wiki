@@ -7,4 +7,10 @@ Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 
 # Progress Reflection
 
+# Problems Encountered
+
+# Projected Progress
+
+# Update of Burndown Chart
+
 # Conclusion
