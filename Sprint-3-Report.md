@@ -11,6 +11,6 @@ Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 
 # Projected Progress
 
-# Update of Burndown Chart
+# Update of Burn down Chart
 
 # Conclusion
