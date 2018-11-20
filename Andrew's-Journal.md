@@ -115,4 +115,7 @@ Reverted old locking mechanism and implemented lock for each category.  Also add
 ### 11/18/2018 (0.5 hours)
 Fixed category lock to set on initial opening.
 
-# Total: 66 hours
+### 11/19/2018 (1.0 hours)
+Changed how each transaction is stored to avoid duplicates and almost completely implemented save budget functionality in refresh method.
+
+# Total: 67 hours
