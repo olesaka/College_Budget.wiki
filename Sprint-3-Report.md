@@ -7,6 +7,11 @@ Since we have a fully functional budget application from sprint 2, the new goal 
 # Intended Progress
 
 # Progress Reflection
+### Database
+One of the features added that seemed like it would take some time to complete was to save a budget to the history section of the database.  This required creating a copy of the current budget’s data along with computing extra values for reporting and comparisons later.  While this appeared to have a descent amount of logic attached to it at first, the built in Firebase library has a feature to copy a section from the database and place it anywhere else for storage.  Adding in the logic for only copying a budget was a little tricky as well because it would only copy when the user logs on.  However, Firebase offers another great tool that allows you to check to check sub-nodes of a database reference to see if a node exists.  By utilizing the original database call to test if the previous month has a node for budget history, we can easily update it regardless of when the user logs on.
+
+### Code Organization
+With so many features to add from sprint 2 keeping code organized was becoming less structured and harder to maintain as more was added.  To help keep the project organized we began storing each category’s data in an object that can perform operations on each aspect of the category.  By keeping all category objects in a list within the home page logic, we were able to reduce the size of this file and separate out unrelated logic to a more appropriate location to be executed.
 
 # Problems Encountered
 ### Database
