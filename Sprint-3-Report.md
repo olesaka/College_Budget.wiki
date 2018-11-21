@@ -5,8 +5,16 @@ Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 Since we have a fully functional budget application from sprint 2, the new goal is to fix any existing bugs in the application, spruce up the user interface, and add additional features.  The last sprint 
 
 # Intended Progress
+### Budget Features
+Since we didn’t get to implement the functionality to set a budget time period from sprint 2, we wanted it to be one of the first aspects worked on in sprint 3. 
+
+### Category Functionality
+In order to help users stay within their budgets while allowing some flexibility, we want to add the functionality to assign a lock to each category.  This lock would signify whether the budget for a category could be altered with another category.  The concept of this feature is that one category’s budget could be raised to account for unexpected extra spending while another’s is reduced by the same amount.  This way a user can remain under budget in the category and leave the total amount budgeted amongst all categories untouched.
 
 # Progress Reflection
+### Budget Features
+After hearing some user feedback about what they would like in a budget application we decided to do away with users being able to set the time period and have it predefined to a monthly budget.  This makes it easier for both the programming aspect and the user because it is one less item needed to be configured.
+
 ### Database
 One of the features added that seemed like it would take some time to complete was to save a budget to the history section of the database.  This required creating a copy of the current budget’s data along with computing extra values for reporting and comparisons later.  While this appeared to have a descent amount of logic attached to it at first, the built in Firebase library has a feature to copy a section from the database and place it anywhere else for storage.  Adding in the logic for only copying a budget was a little tricky as well because it would only copy when the user logs on.  However, Firebase offers another great tool that allows you to check to check sub-nodes of a database reference to see if a node exists.  By utilizing the original database call to test if the previous month has a node for budget history, we can easily update it regardless of when the user logs on.
 
