@@ -118,4 +118,10 @@ Fixed category lock to set on initial opening.
 ### 11/19/2018 (1.0 hours)
 Changed how each transaction is stored to avoid duplicates and almost completely implemented save budget functionality in refresh method.
 
-# Total: 67 hours
+### 11/20/2018 (1.0 hours)
+Added to Sprint 3 report.
+
+### 11/21/2018 (3.5 hours)
+Troubleshooted errors for exchanging money between categories to prevent crashes.  Added extra budget histories for testing.
+
+# Total: 71.5 hours
