@@ -127,4 +127,7 @@ Troubleshooted errors for exchanging money between categories to prevent crashes
 ### 11/22/2018 (4.0 hours)
 Created poster.
 
-# Total: 75.5 hours
+### 11/23/2018 (2.0 hours)
+Started presentation and fixed transactions bug.
+
+# Total: 77.5 hours
