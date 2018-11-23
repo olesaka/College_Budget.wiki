@@ -124,7 +124,7 @@ Added to Sprint 3 report.
 ### 11/21/2018 (3.5 hours)
 Troubleshooted errors for exchanging money between categories to prevent crashes.  Added extra budget histories for testing.
 
-### 11/22/2018 (2.0 hours)
-Created half the poster.
+### 11/22/2018 (4.0 hours)
+Created almost all of poster.
 
-# Total: 73.5 hours
+# Total: 75.5 hours
