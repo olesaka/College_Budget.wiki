@@ -83,4 +83,12 @@ Started on the Budget Overflow logic. The idea is that we want to offer a system
 ### 11/18/2018 (2 hours)
 Added the functionality that was missing from above. Currently a bit shaky because of how transactions are stored in the database, but I'm hoping Andy can relatively easily fix that issue.
 
-## Total: 55.5 hours
+### 11/21/2018 (1.5 hours)
+Looking at the sign out issue again. Trying to figure out ways to call both the FirebaseAuth's and GoogleSignInClient's signOut() methods in such a way that the app doesn't crash. My original attempts were based in calling the methods within the HomePage activity throughout different parts of the activity's final steps before ending. This included calling the signOut()'s and then finish(), placing the signOut()'s within onDestroy() which is called by finish(), and a few other shots in the dark.
+
+My research today has led me to believe that I should not be calling signOut() in the HomePage activity. I should either be calling them within the MainActivity (which is where FirebaseAuth and GoogleSignInAuth were originally created) or within the User object (where we place the two Objects before transferring them to HomePage). I will try both potential solutions tomorrow, unfortunately I am unable to sit down and do any programming today.
+
+### 11/22/2018 (2 hours)
+Success! The solution ended up being to send a boolean result back from the HomePage to the MainActivity upon calling HomePage's finish() method, and then reading that boolean within the MainActivity and if true, calling the signOut() methods inside MainActivity.
+
+## Total: 59 hours
