@@ -91,4 +91,9 @@ My research today has led me to believe that I should not be calling signOut() i
 ### 11/22/2018 (2 hours)
 Success! The solution ended up being to send a boolean result back from the HomePage to the MainActivity upon calling HomePage's finish() method, and then reading that boolean within the MainActivity and if true, calling the signOut() methods inside MainActivity.
 
-## Total: 59 hours
+### 11/23/2018 (4 hours)
+Not quite as successful as I thought. Our app navigation was set up incorrectly and caused issues when attempting to sign out. I spent some time figuring out exactly what was wrong, and I restructured the app navigation and saved almost all functionality. The only thing that broke is that now the HomePage does not update its displayed information when a change is made inside of a Transaction screen. I have set up everything needed to fix this issue, the only thing remaining is actually accessing the database and updating the HomePage accordingly. I have asked Andy if he can take care of this since he is the database guru, but if he is too busy with his own stuff, I will look into it myself. Until I hear from him, I am done with this and will move on.
+
+Additionally, transferred all of the code that was written for the Export functionality from HomePage into Settings. Will begin Export as my final bit tomorrow.
+
+## Total: 63 hours
