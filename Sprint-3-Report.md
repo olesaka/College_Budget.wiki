@@ -41,6 +41,7 @@ In order to sign out a user, the Google Services and Firebase signOut() calls mu
 Our app now only contains an Activity Stack of up to three screens, whereas before the Activity Stack had no potential maximum. the old design could continue to create screens until the device ran out of memory and force shut down our application. Our new design guarantees that only a single Home Page is ever used, and that Home Page's parent will always be the Login Screen meaning that our sign out will now always correctly work, and as a bonus our application no longer has a memory leak.
 
 # Projected Progress
+With limited time left in the semester, there is still a small window of opportunity to continue to add or finish up features on the application.  Aside from small adjustments between now and the end of the semester, the longevity of the project has qualities that would make it a true production level app.  These features include the stretch goals that we didn't have time to complete such as fingerprint authentication and tapping into the Google Card/API.  More short term though would be implementing the smaller scale features such as the graph for comparing previous budgets and 
 
 # Update of Burn down Chart
 
