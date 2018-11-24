@@ -6,7 +6,10 @@ Since we have a fully functional budget application from sprint 2, the new goal 
 
 # Intended Progress
 ### Budget Features
-Since we didn’t get to implement the functionality to set a budget time period from sprint 2, we wanted it to be one of the first aspects worked on in sprint 3. 
+Since we didn’t get to implement the functionality to set a budget time period from sprint 2, we wanted it to be one of the first aspects worked on in sprint 3.  After this quick addition, the rest of the features can be implemented to give the process a more production feel to it.
+
+### History
+In sprint 3 the application will be able to store previous budget histories for the user behind the scenes.  This process will occur when the user logs in and there is no history for the previous month.  This way it doesn't matter when the user logs in.  The history will still be stored for them.  Creating a copy of the current budget may take some time though.  The tree of data may need to be recursively traversed to store everything unless a better solution can be found to copy the data through a Firebase method.  These budgets will also need to be organized within the database with a label of some kind such as a Date Time stamp to track when each budget occurred.
 
 ### Category Functionality
 In order to help users stay within their budgets while allowing some flexibility, we want to add the functionality to assign a lock to each category.  This lock would signify whether the budget for a category could be altered with another category.  The concept of this feature is that one category’s budget could be raised to account for unexpected extra spending while another’s is reduced by the same amount.  This way a user can remain under budget in the category and leave the total amount budgeted amongst all categories untouched.
