@@ -2,7 +2,7 @@
 Prepared by: Andrew Olesak, Daniel Gritters, Jacob Gonser
 
 # Introduction
-Since we have a fully functional budget application from sprint 2, the new goal is to fix any existing bugs in the application, spruce up the user interface, and add additional features.  The last sprint 
+Since we have a fully functional budget application from sprint 2, the new goal is to fix any existing bugs in the application, spruce up the user interface, and add additional features.  The last sprint consisted mostly of adding necessary features to the application while sprint 3 is more about making the application more usable and unique.  
 
 # Intended Progress
 ### Budget Features
