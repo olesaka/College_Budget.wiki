@@ -72,4 +72,15 @@ Created borders for our sections in each of our pages as well as changed some co
 ### 11/4/2018 (2 hours)
 Worked on the Sprint 2 report
 
-# Total: 37.5 hours
+### 11/20/2018 (2 hours)
+Started doing research into Graphs and how to insert them as well as placing all of the data.
+
+### 11/21/2018 (8 hours)
+Started working on major changes to the UI and adding more variety and distinction between values as well as aligning everything correctly.
+
+### 11/24/2018 (5 hours)
+Worked on the final changes to the UI and also adding displays that update with the current month.
+
+
+
+# Total: 52.5 hours
