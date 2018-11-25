@@ -47,6 +47,6 @@ We fulfilled the major milestones that we set for ourselves. We have have a full
 Sprint 3 will consist of advanced features of the application such has storing budget histories and comparing data between.  Included will also be the ability to manage budgets by allocating money in various areas between budgets.  Finally, we have two stretch goals of using fingerprint authentication and tapping into a bank API so categories automatically get updated.
 
 # Update of burn down chart
-![](http://andy.olesak.com/BurndownSprint2.png)
+![](http://www.cis.gvsu.edu/~olesaka/BurndownSprint2.png)
 # Conclusion
 It was a little bit of a daunting task to be able to get the budget up and running by the end of this sprint but we got it done. We hit some hard spots with some of the database layout and adding dynamically to a scrollview while maintaining references to the buttons contained in the xmls, but we pulled through with a functional product that was a little less pleasing to the eye than we expected. We are on course for Sprint 3 and looking forward to what we can get this budget to do for us and get it to look like.
