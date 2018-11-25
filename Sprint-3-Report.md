@@ -45,7 +45,7 @@ All of the major goals were hit except for the goal of having the graphs inside 
 ### Home Screen
 ![](http://www.cis.gvsu.edu/~olesaka/Sprint3Screenshot.png)
 ### Transactions Screen
-![](http://www.cis.gvsu.edu/~olesaka/Sprint3Screensho2.png)
+![](http://www.cis.gvsu.edu/~olesaka/Sprint3Screenshot2.png)
 
 # Problems Encountered
 ### Database
