@@ -96,4 +96,11 @@ Not quite as successful as I thought. Our app navigation was set up incorrectly 
 
 Additionally, transferred all of the code that was written for the Export functionality from HomePage into Settings. Will begin Export as my final bit tomorrow.
 
-## Total: 63 hours
+### 11/24/2018 (7 hours)
+Fixed several small UI issues (deleted unused button, lined up elements neatly, etc). Discovered a flaw where the app would break horribly if turned into landscape mode, so I locked all of the screens into portrait. Discovered and fixed a bug where the app would crash if you tapped the device's back button to try to go from the Home Page to the Login Screen.
+
+Bunch of work on Exporting. I am completely stuck. I cannot figure out a way to allow the user to choose what month to export and then feed that data to database in order to get the budget and export it to a csv. When I put all of a user's stored months into an ArrayList in order to display them within a Spinner, said ArrayList behaves as if it were empty no matter what I do. I cannot extract data from the list because it acts as if it were completely empty. The worst part is that it can correctly populate the Spinner, but nothing else works. Using .isEmpty() returns true, using .size() returns 0, and attempting to call .get() results in an OutOfBoundsException.
+
+Without a way for the user to choose a single month, the only plausible solution would be to export a user's entire history, but I don't believe that to be desired or practical.
+
+## Total: 70 hours
