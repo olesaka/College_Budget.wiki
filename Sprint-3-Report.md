@@ -59,6 +59,7 @@ Our app now only contains an Activity Stack of up to three screens, whereas befo
 With limited time left in the semester, there is still a small window of opportunity to continue to add or finish up features on the application.  Aside from small adjustments between now and the end of the semester, the longevity of the project has qualities that would make it a true production level app.  These features include the stretch goals that we didn't have time to complete such as fingerprint authentication and tapping into the Google Card/API.  More short term though would be implementing the smaller scale features such as the graph for comparing previous budgets.
 
 # Update of Burn down Chart
+![](http://www.cis.gvsu.edu/~olesaka/BurndownSprint2.png)
 
 # Conclusion
 We weren't able to get as much done as we wanted, but still managed to improve the applications functionality and usability.  Since sprint 3 incorporated more intricate features that took more time than planned the shorter time period was a restraint and prevented us from progressing as much as we wanted.  While there is still time to complete more tasks, it may not be enough to implement everything.  However, the improvements we made did add character to the application and give it a more professional look overall.
