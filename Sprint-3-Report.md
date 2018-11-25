@@ -17,6 +17,9 @@ In order to help users stay within their budgets while allowing some flexibility
 ### Sign Out Functionality
 We wanted to give users the ability to sign out of their account if they so desired. this allows users to keep their information more private and safe if they choose to sign out after every session, and additionally grants the ability for multiple users to be able to use the same device to manage their budgets. It is also a requirement of applications that utilize Google Services according to their Terms of Use. Making sure that we follow restrictions and guidelines within the Android development community is exceptionally important for app success and longevity.
 
+### Updated UI
+We wanted to change the UI in such a way that the information would actually pop instead of having to identify what a field was then search for the corresponding label. We wanted everything to be self-explanatory and quickly understandable. We planned on changing the looks up the transaction lines as well as the budget lines. We also wanted to add a visual queue as to whether a person is doing good or bad in a specific category. We wanted this displayed in color, red for if your category is behind and green for it is ahead(grey will be even). Finally, we wanted to be able to have statistics and visual graphs so that the user will be able to see how well they are doing in this months budget compared to the previous months.
+
 # Progress Reflection
 ### Budget Features
 After hearing some user feedback about what they would like in a budget application we decided to do away with users being able to set the time period and have it predefined to a monthly budget.  This makes it easier for both the programming aspect and the user because it is one less item needed to be configured.
@@ -26,6 +29,9 @@ One of the features added that seemed like it would take some time to complete w
 
 ### Code Organization
 With so many features to add from sprint 2 keeping code organized was becoming less structured and harder to maintain as more was added.  To help keep the project organized we began storing each category’s data in an object that can perform operations on each aspect of the category.  By keeping all category objects in a list within the home page logic, we were able to reduce the size of this file and separate out unrelated logic to a more appropriate location to be executed.
+
+### Updated UI
+All of the major goals were hit except for the goal of having the graphs inside of the app. The UI feels a lot more defined than it used to be, however there was no major structural changes such as screen swiping. The goals that accomplished this were the color coordinated indicator for categories (on track or off track) and also many small changes to the overall layout including the line items. The graph was dropped because there was not enough time to refine the new page for the graph. It was looked into and decided that we could get a graph up and running but that would probably be the only thing we had on the screen making it feel unfinished and out of place. 
 
 # Problems Encountered
 ### Database
@@ -41,7 +47,7 @@ In order to sign out a user, the Google Services and Firebase signOut() calls mu
 Our app now only contains an Activity Stack of up to three screens, whereas before the Activity Stack had no potential maximum. the old design could continue to create screens until the device ran out of memory and force shut down our application. Our new design guarantees that only a single Home Page is ever used, and that Home Page's parent will always be the Login Screen meaning that our sign out will now always correctly work, and as a bonus our application no longer has a memory leak.
 
 # Projected Progress
-With limited time left in the semester, there is still a small window of opportunity to continue to add or finish up features on the application.  Aside from small adjustments between now and the end of the semester, the longevity of the project has qualities that would make it a true production level app.  These features include the stretch goals that we didn't have time to complete such as fingerprint authentication and tapping into the Google Card/API.  More short term though would be implementing the smaller scale features such as the graph for comparing previous budgets and 
+With limited time left in the semester, there is still a small window of opportunity to continue to add or finish up features on the application.  Aside from small adjustments between now and the end of the semester, the longevity of the project has qualities that would make it a true production level app.  These features include the stretch goals that we didn't have time to complete such as fingerprint authentication and tapping into the Google Card/API.  More short term though would be implementing the smaller scale features such as the graph for comparing previous budgets.
 
 # Update of Burn down Chart
 
