@@ -130,6 +130,7 @@ Created poster.
 ### 11/23/2018 (2.0 hours)
 Started presentation and fixed transactions bug.
 
-### 11/24/2018 (
+### 11/24/2018 (1.0 hours)
+Added to sprint 3 report and fixed lock button issues for switching activities.
 
-# Total: 77.5 hours
+# Total: 78.5 hours
