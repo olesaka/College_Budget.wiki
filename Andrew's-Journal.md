@@ -130,4 +130,6 @@ Created poster.
 ### 11/23/2018 (2.0 hours)
 Started presentation and fixed transactions bug.
 
+### 11/24/2018 (
+
 # Total: 77.5 hours
