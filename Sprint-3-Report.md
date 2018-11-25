@@ -17,7 +17,7 @@ In order to help users stay within their budgets while allowing some flexibility
 ### Sign Out Functionality
 We wanted to give users the ability to sign out of their account if they so desired. this allows users to keep their information more private and safe if they choose to sign out after every session, and additionally grants the ability for multiple users to be able to use the same device to manage their budgets. It is also a requirement of applications that utilize Google Services according to their Terms of Use. Making sure that we follow restrictions and guidelines within the Android development community is exceptionally important for app success and longevity.
 
-### Export A Monthly Budget History
+### Export A Monthly Budget
 We wanted to have the ability for a user to export a specific month's budget. The plan was to allow the user to choose from any month in which they had a budget, and then export all of that month's information into a .csv file that the user could then transfer to their computer/laptop and examine more closely in applications like Microsoft Excel.
 
 ### Updated UI
