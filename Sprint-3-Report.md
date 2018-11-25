@@ -42,6 +42,11 @@ With so many features to add from sprint 2 keeping code organized was becoming l
 ### Updated UI
 All of the major goals were hit except for the goal of having the graphs inside of the app. The UI feels a lot more defined than it used to be, however there was no major structural changes such as screen swiping. The goals that accomplished this were the color coordinated indicator for categories (on track or off track) and also many small changes to the overall layout including the line items. The graph was dropped because there was not enough time to refine the new page for the graph. It was looked into and decided that we could get a graph up and running but that would probably be the only thing we had on the screen making it feel unfinished and out of place. 
 
+### Home Screen
+![](http://www.cis.gvsu.edu/~olesaka/Sprint3Screenshot.png)
+### Transactions Screen
+![](http://www.cis.gvsu.edu/~olesaka/Sprint3Screensho2.png)
+
 # Problems Encountered
 ### Database
 When adding the features of sprint 3 to the application, we had an issue that two transactions on the same day for the same category with identical messages would cause a crash.  This was because we were using the current date as a node and the transaction message as the key in a sub-node.  To avoid this from happening we use a datetime stamp instead so that each transaction still has a date associated with it and we don't have to worry about the application crashing for duplicate messages.  While it adds a little more data to the database, it was an optimal solution.
