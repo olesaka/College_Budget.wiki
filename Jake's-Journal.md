@@ -103,4 +103,9 @@ Bunch of work on Exporting. I am completely stuck. I cannot figure out a way to 
 
 Without a way for the user to choose a single month, the only plausible solution would be to export a user's entire history, but I don't believe that to be desired or practical.
 
-## Total: 70 hours
+### 11/25/2018 (2 hours)
+Looked a bit more into Exporting, but it just doesn't seem viable to complete by tomorrow, and we have to get the report, presentation, and poster set up and ready to go.
+
+Worked on my portion of the sprint report. Read over everyone else's for grammar/spelling, and proofread the poster and powerpoint.
+
+## Total: 72 hours
