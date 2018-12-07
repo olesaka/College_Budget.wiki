@@ -133,4 +133,13 @@ Started presentation and fixed transactions bug.
 ### 11/24/2018 (1.0 hours)
 Added to sprint 3 report and fixed lock button issues for switching activities.
 
-# Total: 78.5 hours
+### 12/1/2018 (3.0 hours)
+Started to fix bug with adding a category.
+
+### 12/2/2018 (2.5 hours)
+Continued to debug category issue.
+
+### 12/6/2018 (1.0 hours)
+Solved category bug and fixed it.
+
+# Total: 80 hours
