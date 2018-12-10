@@ -10,5 +10,12 @@ College Budget is an easy to use mobile application designed for students to sto
 # Software Engineering Code of Ethics and Professional Practice
 
 # Teamwork Reflection
+Developing a large-scale application as part of a team presents many challenges that can either be a benefit or disadvantage to a project.  With a new team, overcoming obstacles was difficult at first, but improved as our familiarity increased.  Our primary form of communication was Slack which allowed us to be in constant contact at any given time.  This instant messaging tool enabled us to be on the same page when we needed to quickly make necessary changes or adapt in a timely manner.  While meetings were not on a set schedule, any member of the group could request one to discuss the issues of their choice.  Topics usually consisted of high-level concepts such as project flow, overall layout, and implementations.  We had no defined leader to keep the balance of power more equal amongst the group and ensure that all ideas are unanimously evaluated.
+
+### Andrew Olesak
+
+### Daniel Gritters
+
+### Jacob Gonser
 
 # Conclusion
