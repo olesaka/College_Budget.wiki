@@ -142,4 +142,7 @@ Continued to debug category issue.
 ### 12/6/2018 (1.0 hours)
 Solved category bug and fixed it.
 
-# Total: 80 hours
+### 12/9/2018 (2.0 hours)
+Added to final report.
+
+# Total: 82 hours
