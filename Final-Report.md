@@ -17,5 +17,6 @@ Each person brought various strengths to the table, both programmatically and in
 ### Daniel Gritters
 
 ### Jacob Gonser
+I believe that each member of this team was able to contribute in different but valuable ways. Because no one on the team had any past experience in mobile development, we had to team up in both research and development in order to successfully complete this project. In my opinion, I did well in communication as well as software organization. I did my best to keep my partners updated on what I was working on and what I had completed, mostly using Slack as our platform of communication. I kept my code well commented so that any other member could jump in and quickly get a feel for how everything functioned, and I tried to announce all task completions as well as any difficulties I encountered in the Slack channel. In addition to good communication, I believe I was strong in keeping our code base more or less organized. I had the advantage of simultaneously taking Mobile Applications (CIS 357) this semester, so as the semester progressed, I was able to learn new tips and tricks of mobile development that the team otherwise wouldn't have known about. This allowed me to fix and restructure several pieces of functionality (both large and small) that could have caused problems in the future had they not been addressed.
 
 # Conclusion
