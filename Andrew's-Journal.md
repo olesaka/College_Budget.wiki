@@ -145,4 +145,7 @@ Solved category bug and fixed it.
 ### 12/9/2018 (2.0 hours)
 Added to final report.
 
-# Total: 82 hours
+### 12/10/2018 (2.0 hours)
+Made one code change and started video.
+
+# Total: 84 hours
