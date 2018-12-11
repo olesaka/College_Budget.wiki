@@ -113,4 +113,12 @@ Looked a bit more into Exporting, but it just doesn't seem viable to complete by
 
 Worked on my portion of the sprint report. Read over everyone else's for grammar/spelling, and proofread the poster and powerpoint.
 
-## Total: 74 hours
+### 12/09/2018 (2 hours)
+Cleaned up the code base. Removed unused files/code, added comments throughout files to keep things easy to read and organized.
+
+Added my portion of the Teamwork Reflection to the Final Report
+
+### 12/10/2018 (1 hour)
+Added a hefty chunk of the main body into the Final Report
+
+## Total: 77 hours
