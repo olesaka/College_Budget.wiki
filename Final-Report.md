@@ -21,6 +21,8 @@ In order to prevent data leaks and keep user information safe, we decided to use
 ### UI Design
 Our main goal with the User Interface was to create something very simple and intuitive to use. As a result, our application has a total of three unique screens, the login screen, the home screen, and the category/transaction screen. All of our functionality is fit neatly into as few screens as possible in order to keep navigation simple, as well as ensure that a user can get from anywhere in the app to anywhere else with a minimum number of interactions. This strengthens the stream-lined feel that we are going for with our application.
 
+![](http://www.cis.gvsu.edu/~olesaka/Screens.png)
+
 ### Repository Organization
 Our code base is stored in a GitHub repository owned by Andrew. It contains two branches; Master and Develop, where Master is the most recent fully functioning and fleshed out version of the application, and Develop contains the most recent test functionality. Each individual was responsible for keeping nonfunctional and overly buggy changes on their own local machines until they successfully achieved a stable commit point. At this point, we could then push the additions to Develop, where the other team members could pull and test all changes to ensure that everything was functioning correctly. At the point where a set of changes were pushed to Develop and successfully reviewed by all member, we finally would merge Develop into Master in order to keep Master clean, updated, and fully functioning.
 
