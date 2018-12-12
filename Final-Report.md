@@ -15,6 +15,8 @@ The College Budget Mobile Application has five main functionalities that make bu
 ### Database Implementation
 Our data storage uses Google Firebase's Realtime Database to store users' budgeting information in real time. Firebase is a NoSQL database that uses a tree structure to store data rather than tables like SQL. It also allows us to keep all of a user's information in the cloud, so anywhere the the user has access to WiFi and/or 4G/LTE connection they can access and interact with their budgeting data. 
 
+![](http://www.cis.gvsu.edu/~olesaka/Realtime.png)
+
 ### User Authentication
 In order to prevent data leaks and keep user information safe, we decided to use Google Services to handle user authentication and data security. Google Services provides a very nice sign in/out in tandem with Firebase, and also has a multi-billion dollar corporation backing the security aspect of the authentication. This means that we as developers do not have to deal with keeping emails and passwords safe, and by using Google products for both authentication and data storage, we have access to very smooth integration into our application.
 
