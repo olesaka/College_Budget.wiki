@@ -18,9 +18,12 @@ Our data storage uses Google Firebase's Realtime Database to store users' budget
 ![](http://www.cis.gvsu.edu/~olesaka/Realtime.png)
 
 ### Authentication
-In order to prevent data leaks and keep user information safe, we decided to use Google Services to handle user authentication and data security. Google Services provides a very nice sign in/out in tandem with Firebase, and also has a multi-billion dollar corporation backing the security aspect of the authentication. This means that we as developers do not have to deal with keeping emails and passwords safe, and by using Google products for both authentication and data storage, we have access to very smooth integration into our application.  Below shows how user accounts can be managed from the backend.  Because all the work is handled by 
+In order to prevent data leaks and keep user information safe, we decided to use Google Services to handle user authentication and data security. Google Services provides a very nice sign in/out in tandem with Firebase, and also has a multi-billion dollar corporation backing the security aspect of the authentication. This means that we as developers do not have to deal with keeping emails and passwords safe, and by using Google products for both authentication and data storage, we have access to very smooth integration into our application.  While our application appears to be authenticating users, the real work is actually being passed off to Google Firebase which can be seen below and gives our application a professional look.
 
 ![](http://www.cis.gvsu.edu/~olesaka/Auth.png)
+
+Below shows how user accounts can be managed from the backend.  Because all the work is handled by Firebase, we can keep track of application statistics such as number of total users and retention of users depending on when they became a user and last signed in.
+
 ![](http://www.cis.gvsu.edu/~olesaka/Authentication.png)
 
 ### UI Design
