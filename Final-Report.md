@@ -26,6 +26,8 @@ Our main goal with the User Interface was to create something very simple and in
 ### Repository Organization
 Our code base is stored in a GitHub repository owned by Andrew. It contains two branches; Master and Develop, where Master is the most recent fully functioning and fleshed out version of the application, and Develop contains the most recent test functionality. Each individual was responsible for keeping nonfunctional and overly buggy changes on their own local machines until they successfully achieved a stable commit point. At this point, we could then push the additions to Develop, where the other team members could pull and test all changes to ensure that everything was functioning correctly. At the point where a set of changes were pushed to Develop and successfully reviewed by all member, we finally would merge Develop into Master in order to keep Master clean, updated, and fully functioning.
 
+### Burndown Chart
+While our team started off with plateaus, our knowledge and skills increased as we progressed and the project as a whole started to move more linearly.  We didn't complete all of our goals, but some of them were already marked as stretch goals due to their complexity and time consuming attributes such as tapping to the Google Card API.
 ![](http://www.cis.gvsu.edu/~olesaka/FinalBurndown.png)
 
 # Software Engineering Code of Ethics and Professional Practice
