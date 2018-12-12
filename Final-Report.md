@@ -17,8 +17,10 @@ Our data storage uses Google Firebase's Realtime Database to store users' budget
 
 ![](http://www.cis.gvsu.edu/~olesaka/Realtime.png)
 
-### User Authentication
+### Authentication
 In order to prevent data leaks and keep user information safe, we decided to use Google Services to handle user authentication and data security. Google Services provides a very nice sign in/out in tandem with Firebase, and also has a multi-billion dollar corporation backing the security aspect of the authentication. This means that we as developers do not have to deal with keeping emails and passwords safe, and by using Google products for both authentication and data storage, we have access to very smooth integration into our application.
+
+![](http://www.cis.gvsu.edu/~olesaka/Authentication.png)
 
 ### UI Design
 Our main goal with the User Interface was to create something very simple and intuitive to use. As a result, our application has a total of three unique screens, the login screen, the home screen, and the category/transaction screen. All of our functionality is fit neatly into as few screens as possible in order to keep navigation simple, as well as ensure that a user can get from anywhere in the app to anywhere else with a minimum number of interactions. This strengthens the stream-lined feel that we are going for with our application.
