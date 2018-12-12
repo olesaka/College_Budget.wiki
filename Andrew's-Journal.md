@@ -151,4 +151,7 @@ Made one code change and started video.
 ### 12/11/2018 (2.0 hours)
 Created video and added photos to final report.
 
-# Total: 86 hours
+### 12/12/2018 (2.0 hours)
+Added to and finalized final report.
+
+# Total: 88 hours
