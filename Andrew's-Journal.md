@@ -148,4 +148,7 @@ Added to final report.
 ### 12/10/2018 (2.0 hours)
 Made one code change and started video.
 
-# Total: 84 hours
+### 12/11/2018 (2.0 hours)
+Created video and added photos to final report.
+
+# Total: 86 hours
